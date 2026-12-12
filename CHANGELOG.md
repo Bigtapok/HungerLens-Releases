@@ -5,10 +5,14 @@
 ## Как выбрать версию
 
 1. В главном окне нажмите **«Обновить»**. Также можно открыть выбор версии сочетанием **Alt+F11**, доступным с [версии 1.20.2](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.20.2).
-2. Для установки 1.30.1 выберите **«Актуальная стабильная»**. Предрелизы доступны в пункте **«Последняя тестовая»**. Номер сборки указан рядом с названием.
+2. Для установки 1.31.0 выберите **«Актуальная стабильная»**. Предрелизы доступны в пункте **«Последняя тестовая»**. Номер сборки указан рядом с названием.
 3. Нажмите **«Установить и перезапустить»**. Линза скачает выбранную сборку и откроется снова. Настройки сохранятся.
 
-На 12 декабря 2026 года в меню доступны тестовая **1.21.3-test.1** и стабильная **1.30.1**.
+На 12 декабря 2026 года в меню доступны тестовая **1.21.3-test.1** и стабильная **1.31.0**.
+
+## Стабильная 1.31.0
+
+При первом запуске после обновления Линза покажет, что изменилось с вашей прошлой версии. Если вы пропустили несколько выпусков, свежие записи будут сверху. Нажмите «Понятно», чтобы вернуться в Линзу, или «Все патчноуты», чтобы открыть историю версий. Окно работает без интернета.
 
 ## Стабильная 1.30.1
 
@@ -94,6 +98,45 @@
 - Для писем, рецептов и коробок с косметическими схемами глазик подсказывает, когда стоит навести курсор и дождаться названия.
 - «При себе» складывает стоимость вещей персонажа и кошелька. Нажмите «Начать» перед рейдом, чтобы видеть изменение суммы, или «Сброс», чтобы начать отсчёт заново.
 - При обыске видны цены добычи и личных вещей, включая рюкзак и экипировку в окне Item Bag.
+
+## Ранние стабильные версии
+
+| Версия | Что изменилось для игрока |
+|---|---|
+| [1.20.5](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.20.5) | Выбор объекта в стопке на карте. |
+| [1.20.4](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.20.4) | Места появления рецептов. |
+| [1.20.3](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.20.3) | Точки карты и подсказки. |
+| [1.20.2](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.20.2) | Выбор версии по Alt+F11. |
+| [1.20.1](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.20.1) | Просмотр скриншотов в игре. |
+| [1.20.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.20.0) | Скриншоты объектов карты. |
+| [1.19.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.19.0) | Скриншоты мест. |
+| [1.18.1](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.18.1) | Подземные контейнеры на карте. |
+| [1.18.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.18.0) | Квесты на игровой карте. |
+| [1.17.1](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.17.1) | Ключи в одной точке. |
+| [1.17.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.17.0) | Сундуки и ключи на игровой карте. |
+| [1.16.2](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.16.2) | Значки ресурсов рядом с игроком. |
+| [1.16.1](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.16.1) | Отчёт диагностики по Alt+F12. |
+| [1.16.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.16.0) | Автоматическая диагностика за 48 часов. |
+| [1.15.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.15.0) | Стабильные значки и диагностика оверлея. |
+| [1.14.1](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.14.1) | Полный список ресурсов на карте. |
+| [1.14.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.14.0) | Фильтры сбора прямо на карте. |
+| [1.13.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.13.0) | Все три профессии и 32 ресурса. |
+| [1.12.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.12.0) | Личный флажок и компас без комнаты. |
+| [1.11.2](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.11.2) | Круглые значки сбора и устойчивые группы. |
+| [1.11.1](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.11.1) | Изображения ресурсов на карте. |
+| [1.11.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.11.0) | Интерактивная карта сбора. |
+| [1.10.1](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.10.1) | Видимость полос на компасе. |
+| [1.10.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.10.0) | Три метки на компасе. |
+| [1.9.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.9.0) | Указатель на компасе для трёх карт. |
+| [1.8.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.8.0) | Направление к метке на Jacques Bridge. |
+| [1.7.1](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.7.1) | Боковые кнопки мыши. |
+| [1.7.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.7.0) | Комнаты на троих и цвета флажков. |
+| [1.6.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.6.0) | Интернет-комнаты для двоих. |
+| [1.2.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.2.0) | Сворачивание в трей. |
+| [1.1.2](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.1.2) | Перезапуск после обновления. |
+| [1.1.1](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.1.1) | Автообновление для Windows. |
+| [1.1.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.1.0) | Автообновление. |
+| [1.0.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.0.0) | Первый публичный выпуск. |
 
 ## История тестовых сборок
 
