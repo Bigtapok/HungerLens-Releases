@@ -55,6 +55,10 @@ Choose **Share → Publish → Copy code** for a personal category. Anyone with 
 
 In **Room**, create an internet room and send the invitation privately. The host PC runs the room through Cloudflare. Other players paste the invitation to join. Pick a flag color. Up to three flags can point to different locations. Only flags are shared, while map filters and quest progress stay personal.
 
+Choose Account → Sign in. On gamelens-five.vercel.app, use a linked Steam or Discord account, your private key or create an account. When registering, save your key before confirming. The website only shows it once. Never share keys, codes or sign-in links. Only approve requests you started on this PC. Check the name and ID, then select Confirm desktop sign-in within ten minutes. If the return is blocked, select Enter code manually in Hunger Lens. On shared PCs, sign out of both the website and the app. Sign-in leaves local characters intact.
+
+Share app launch statistics is off by default. If enabled, including in guest mode, the service records launch days in UTC, version, language and sign-in status under a hash of the device’s guest ID. This excludes names, screenshots and game data. Uncheck the option under Account to stop sending statistics.
+
 In **Account**, choose a display name to get an ID. Save your private recovery key somewhere safe or link Steam or Discord before signing out. Confirm sign-in in a browser on the same PC. If the browser does not return to the app, enter the one-time code manually. Never share sign-in codes or keys.
 
 Use **Friends → My ID** to share your public ID. Send a request using a friend’s eight-digit number. Right-click a friend or press Shift+F10 to invite them to a room, send a category, remove them or block them. Invitations last ten minutes. Preview category offers under **Friends → Categories** within seven days. The default status is **Invisible**. Change it to receive pop-ups, or check invitations in the list.
@@ -121,6 +125,10 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 ## Аккаунт Линзы
 
+На вкладке «Аккаунт» нажмите «Войти в аккаунт». На сайте gamelens-five.vercel.app войдите через ранее привязанный Steam или Discord, используйте личный ключ или создайте аккаунт. При регистрации сохраните ключ до подтверждения. Сайт показывает его один раз. Не пересылайте ключи, коды и ссылки входа. Подтверждайте только собственный запрос с этого ПК. Проверьте ник и ID, затем нажмите «Подтвердить вход в Линзу». На всё есть 10 минут. Если возврат заблокирован, выберите «Ввести код вручную» в Линзе. Вход на сайте и в Линзе независим. На общем ПК выйдите из обоих. Вход не заменяет локальных персонажей.
+
+«Отправлять статистику запусков» выключено по умолчанию. Если включить, даже в гостевом режиме сервис учитывает дни запусков по UTC, версию, язык и факт входа. Для подсчёта повторных запусков используется хеш идентификатора гостевой сессии устройства. Без ников, снимков и игровых данных. Отключите галочку на вкладке «Аккаунт», чтобы прекратить отправку.
+
 Играть можно в гостевом режиме. Для постоянного ID откройте «Аккаунт», введите ник и нажмите «Создать аккаунт». Допустимы 2–20 русских или латинских букв, цифры, дефис и знак _. При переименовании восемь цифр ID остаются прежними. Кнопка «Копировать ID» копирует только номер.
 
 Сразу настройте восстановление доступа. В разделе «Личный ключ» нажмите «Скопировать ключ» и сохраните его в надёжном месте отдельно от ПК. Можно также привязать Discord, Steam или оба способа.
@@ -175,7 +183,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 Откройте игровую карту, нажмите F6 → «Рецепты» и отметьте нужный свиток. Наведите курсор на значок, чтобы увидеть шанс находки по таблице добычи и ближайший ориентир. Для Sapper’s Cuirass на Jacques Bridge стрелка вниз указывает на Jacques Folly. Точку можно скрыть галочкой «Подземные рецепты».
 
-**[Версия 1.46.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.46.0)** показывает снимки объектов карты, цены предметов, квесты, места сбора и добычи, флажки команды и направления на компасе. Линза распознаёт изображение на экране. Карта и цены основаны на [Hunger Atlas](https://hunger.doctor-games.com/).
+**[Версия 1.47.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.47.0)** показывает снимки объектов карты, цены предметов, квесты, места сбора и добычи, флажки команды и направления на компасе. Линза распознаёт изображение на экране. Карта и цены основаны на [Hunger Atlas](https://hunger.doctor-games.com/).
 
 В F6 откройте «Вся добыча» → «Двор и поле» → Chicken Coop. На Sarlat Farm теперь 26 возможных мест, на Sombre Forest — 6, на Jacques Bridge — 27. Наведите курсор на материал, чтобы увидеть уровень профессии, выход за сбор и шанс появления одного узла. В карточках двух заданий доступна ссылка «Открыть гайд в браузере».
 
@@ -183,7 +191,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 [История версий и инструкция по обновлению](https://github.com/Bigtapok/HungerLens-Releases/blob/main/CHANGELOG.md)
 
-При первом запуске после обновления Линза один раз покажет изменения между прежней и установленной версиями. «Понятно» закроет окно, а «Все патчноуты» откроет полную историю. Её также можно прочитать без интернета на вкладке «Патчноуты». Нажмите «Обновить» рядом с «Настройками» или используйте Alt+F11. Для установки версии 1.46.0 выберите «Актуальная стабильная» и нажмите «Установить и перезапустить». Тестовые сборки доступны в том же меню. Если клавиша занята другой программой, откройте главное окно Линзы и нажмите Alt+F11 в нём.
+При первом запуске после обновления Линза один раз покажет изменения между прежней и установленной версиями. «Понятно» закроет окно, а «Все патчноуты» откроет полную историю. Её также можно прочитать без интернета на вкладке «Патчноуты». Нажмите «Обновить» рядом с «Настройками» или используйте Alt+F11. Для установки версии 1.47.0 выберите «Актуальная стабильная» и нажмите «Установить и перезапустить». Тестовые сборки доступны в том же меню. Если клавиша занята другой программой, откройте главное окно Линзы и нажмите Alt+F11 в нём.
 
 Готовое обновление также устанавливается при полном выходе через меню значка в трее. Настройки сохраняются.
 
@@ -248,7 +256,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 ## Цены и диагностика
 
-В стабильной версии 1.46.0 откройте Inventory, Item Stash или контейнер в матче в английском интерфейсе 16:9. При обыске на 16:9 и 16:10 Линза также находит ячейки, когда видна лишь часть меню и таймер выхода закрывает Inventory. Глазик над конвертом письма, свитком рецепта или коробкой косметической схемы означает, что цену можно уточнить. Наведите курсор на ячейку и дождитесь игровой подсказки с названием. Если название однозначно и цена известна, на месте глазика появится сумма. При открытии окна цена появляется после того, как Линза дважды увидит предметы на тех же местах. При обыске цены видны над добычей слева, в том числе в окне с полосой прокрутки, и над вещами персонажа справа. Цена стопки показана цветными числами. Например, 9 серебра и 38 меди отображаются как серебряное «9» и медное «38». Пустые ячейки с серыми силуэтами остаются без цены. При закрытии меню или переходе на карту подписи исчезают независимо от назначенных в игре клавиш. При наведении на предмет в центре Item Stash цены остальных видимых вещей остаются на экране. Колесо мыши и нажатие на полосу прокрутки скрывают цены. После остановки списка Линза возвращает их к верхнему краю ячеек.
+В стабильной версии 1.47.0 откройте Inventory, Item Stash или контейнер в матче в английском интерфейсе 16:9. При обыске на 16:9 и 16:10 Линза также находит ячейки, когда видна лишь часть меню и таймер выхода закрывает Inventory. Глазик над конвертом письма, свитком рецепта или коробкой косметической схемы означает, что цену можно уточнить. Наведите курсор на ячейку и дождитесь игровой подсказки с названием. Если название однозначно и цена известна, на месте глазика появится сумма. При открытии окна цена появляется после того, как Линза дважды увидит предметы на тех же местах. При обыске цены видны над добычей слева, в том числе в окне с полосой прокрутки, и над вещами персонажа справа. Цена стопки показана цветными числами. Например, 9 серебра и 38 меди отображаются как серебряное «9» и медное «38». Пустые ячейки с серыми силуэтами остаются без цены. При закрытии меню или переходе на карту подписи исчезают независимо от назначенных в игре клавиш. При наведении на предмет в центре Item Stash цены остальных видимых вещей остаются на экране. Колесо мыши и нажатие на полосу прокрутки скрывают цены. После остановки списка Линза возвращает их к верхнему краю ячеек.
 
 Чтобы узнать цену рецепта или косметической схемы, наведите курсор на свиток и дождитесь подсказки с полным названием. Например, Longsword стоит 5 сер. 25 мед., а Metallurgist Recipe - Longsword — 52 сер. 50 мед. У двух вариантов Physician Recipe - Empusa’s Tonic совпадают название и редкость, поэтому точная цена по подсказке недоступна. [MetaForge](https://metaforge.app/hunger/database/all) · [Косметические схемы TH.GL](https://hunger.th.gl/db/schemas)
 
