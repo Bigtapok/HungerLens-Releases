@@ -1,3 +1,11 @@
+## Stable 1.46.0
+
+Raid results and extraction timer
+
+The main window shows total raids, successful extractions and failures. Keep the game in focus until the result appears. Hunger Lens counts each result once, even if you stay on the XP screen. Totals are saved on this PC and shared across characters.
+
+Hunger Lens clears its countdown as soon as it detects success or failure, even before the second airship arrives. The first airship announcement starts a fresh countdown in the next raid.
+
 ## Stable 1.45.1
 
 Language menu in the main window
