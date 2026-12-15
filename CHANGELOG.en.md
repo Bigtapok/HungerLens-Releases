@@ -1,3 +1,9 @@
+## Stable 1.45.1
+
+Language menu in the main window
+
+Click the globe in the top right corner of any tab. The menu lists Русский and English. A check mark shows the current language. Select it again or dismiss the menu to keep it. Save your edits and leave your room before switching languages. Hunger Lens restarts once you confirm.
+
 ## Stable 1.45.0
 
 English and Russian
