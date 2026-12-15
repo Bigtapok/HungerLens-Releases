@@ -1,5 +1,11 @@
 # Hunger Lens для Windows
 
+[GameLens на русском](https://gamelens-five.vercel.app/ru/) · [GameLens in English](https://gamelens-five.vercel.app/en/)
+
+HUNGER — первая игра в GameLens. Клиент для Windows называется **Hunger Lens**. На сайте можно попробовать демо перед установкой.
+
+HUNGER is the first game supported by GameLens. The Windows app is called **Hunger Lens**. Try the interactive demo on the website before installing.
+
 **[Скачать для Windows x64 · Download for Windows x64](https://github.com/Bigtapok/HungerLens-Releases/releases/latest/download/HungerLens-Windows-x64.zip)**  ·  [English](#english)  ·  [Русский](#язык-линзы)
 
 ## Язык Линзы
