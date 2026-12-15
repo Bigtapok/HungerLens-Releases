@@ -1,5 +1,67 @@
 # Hunger Lens для Windows
 
+**[Скачать для Windows x64 · Download for Windows x64](https://github.com/Bigtapok/HungerLens-Releases/releases/latest/download/HungerLens-Windows-x64.zip)**  ·  [English](#english)  ·  [Русский](#язык-линзы)
+
+## Язык Линзы
+
+Нажмите **English** рядом с «Обновить», чтобы перейти на английский. Для возврата выберите **Русский**. Перед подтверждением сохраните правки и завершите сеанс в комнате. Линза перезапустится и запомнит выбор для вашей учётной записи Windows. В установщике язык меняется сразу.
+
+На русской Windows и при обновлении с сохранёнными настройками или историей версий Линза открывается на русском. При первой установке на остальных системах — на английском. Язык Линзы не меняет распознавание. Для него нужны английский интерфейс HUNGER и английский компонент Windows OCR.
+
+## English
+
+Hunger Lens is a Windows companion for HUNGER. See estimated stack values, highlight items you want to keep and share map flags with up to two teammates. Guest mode works without an account.
+
+### Installation and language
+
+1. Extract the entire ZIP into a folder you can write to. Run `HungerLens-Setup.exe`. Select **English** if the installer opens in Russian. It checks .NET Framework 4.8 and English text recognition. Choose **Install missing components** if needed.
+2. Select **Open Hunger Lens** or double-click `HungerLens.exe` after setup. Run HUNGER in English in windowed or borderless mode. The game language and Windows English OCR are required for text recognition in either interface language.
+3. On a first installation the app uses Russian on Russian Windows and English elsewhere. Existing installations with saved settings or update history keep Russian. To switch, select **English** or **Русский** next to **Update**. Save edits and leave your room before confirming the restart. The installer changes language immediately. Your choice stays on this Windows account.
+
+Closing the main window hides it in the system tray. Click the magnifying glass to reopen it. Right-click it and select **Exit** to quit.
+
+### Inventory and prices
+
+Open Inventory, Item Stash or a loot window. Numbers above a slot show the estimated stack value in gold, silver and copper. An eye means the icon alone is ambiguous. Hover until the game displays the English item name. Use a 16:9 screen for inventory and stash. Loot windows also support 16:10.
+
+- **F8** shows a price on demand. **F9** pins or unpins a stack for comparison. **F10** toggles automatic prices on hover. Adjust shortcuts, side mouse buttons and hover delay in **Settings**.
+- **Carried** includes your wallet and recognized belongings. Press **Start** in a full inventory to track changes during a raid. **Reset** sets a new baseline. Check the exclusions shown for unidentified items.
+- At merchants, compare the price per item with its reference value. **Buy / ea.** uses the usual price for your reputation rank when available. **Sell / ea.** compares the merchant offer with the base price.
+- The approximate extraction timer starts at the first airship announcement. If it carries over into another raid, use **Reset extraction timer** in the tray menu. **Skill timers** in Settings controls cooldown estimates.
+
+### Map, quests and characters
+
+On the surface of Sarlat Farm, Sombre Forest or Jacques Bridge, open the in-game map and press **F6**. Enable **Show points on map**. Choose **Locked**, **All loot**, **Gathering**, **Loose keys**, **Quests** or **Recipes**. Markers show possible locations. They do not confirm what spawned in your match.
+
+- Select a quest name to see steps. Track map objectives and quest status separately. Mark steps as completed to hide them. Repeatable quests are grouped by period.
+- **F7** places or moves a flag. Press it again at the base to remove it. Your compass shows the direction. Open the map to refresh your position. One personal flag is available outside rooms.
+- Left-click a location to see its details. Choose **Show location** to suggest a screenshot. Paste with Ctrl+V, mark the spot and review the image for private information before submitting. Approved screenshots are visible to other players.
+- Switch character profiles in F6. Each keeps its own map filters, quest progress, favorites and subscriptions. You can copy a profile with or without quest progress.
+
+### Favorites and shared lists
+
+Press **F6** inside Inventory or Item Stash, or select **Favorites** on the map. Search for the English item name, select a category or create one, then choose **Add to favorites**. Pick a color for the corners of matching slots. Esc closes the panel.
+
+Choose **Share → Publish → Copy code** for a personal category. Anyone with the code can preview it via **Add by code** and subscribe without an account. Publishing changes updates all subscribers under the same code. Each subscriber controls their own colors and visibility. Keep your owner backup key private. **Stop sharing** revokes the code.
+
+### Rooms, friends and accounts
+
+In **Room**, create an internet room and send the invitation privately. The host PC runs the room through Cloudflare. Other players paste the invitation to join. Pick a flag color. Up to three flags can point to different locations. Only flags are shared, while map filters and quest progress stay personal.
+
+In **Account**, choose a display name to get an ID. Save your private recovery key somewhere safe or link Steam or Discord before signing out. Confirm sign-in in a browser on the same PC. If the browser does not return to the app, enter the one-time code manually. Never share sign-in codes or keys.
+
+Use **Friends → My ID** to share your public ID. Send a request using a friend’s eight-digit number. Right-click a friend or press Shift+F10 to invite them to a room, send a category, remove them or block them. Invitations last ten minutes. Preview category offers under **Friends → Categories** within seven days. The default status is **Invisible**. Change it to receive pop-ups, or check invitations in the list.
+
+**Account → Cloud backup** stores one manual backup per account. Saving again replaces it. On another PC, sign in, select **Restore** and choose characters to add. Existing profiles are preserved. Save private keys and category ownership keys separately. They are excluded from backups.
+
+### Updates and troubleshooting
+
+Use **Update** or **Alt+F11** to select a stable or test build. Review changes offline under **Patch notes**. Press **Alt+F12** to mark an issue, save a ZIP or send a diagnostic report and copy its ID. The last 48 hours of logs can include in-game coordinates. Reports are sent only when you choose to send them.
+
+Hunger Lens is an independent companion. It uses on-screen images. Item values, map locations and timing are estimates.
+
+## Русский · руководство
+
 ## Облачная копия персонажей
 
 Войдите в аккаунт Линзы и откройте «Аккаунт» → «Облачная копия». При открытии Линза проверяет дату, размер и число сохранённых персонажей. Играть и менять профили по-прежнему можно без сети.
@@ -104,7 +166,7 @@
 
 Откройте игровую карту, нажмите F6 → «Рецепты» и отметьте нужный свиток. Наведите курсор на значок, чтобы увидеть шанс находки по таблице добычи и ближайший ориентир. Для Sapper’s Cuirass на Jacques Bridge стрелка вниз указывает на Jacques Folly. Точку можно скрыть галочкой «Подземные рецепты».
 
-**[Версия 1.44.1](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.44.1)** показывает снимки объектов карты, цены предметов, квесты, места сбора и добычи, флажки команды и направления на компасе. Линза распознаёт изображение на экране. Карта и цены основаны на [Hunger Atlas](https://hunger.doctor-games.com/).
+**[Версия 1.45.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.45.0)** показывает снимки объектов карты, цены предметов, квесты, места сбора и добычи, флажки команды и направления на компасе. Линза распознаёт изображение на экране. Карта и цены основаны на [Hunger Atlas](https://hunger.doctor-games.com/).
 
 В F6 откройте «Вся добыча» → «Двор и поле» → Chicken Coop. На Sarlat Farm теперь 26 возможных мест, на Sombre Forest — 6, на Jacques Bridge — 27. Наведите курсор на материал, чтобы увидеть уровень профессии, выход за сбор и шанс появления одного узла. В карточках двух заданий доступна ссылка «Открыть гайд в браузере».
 
@@ -112,7 +174,7 @@
 
 [История версий и инструкция по обновлению](https://github.com/Bigtapok/HungerLens-Releases/blob/main/CHANGELOG.md)
 
-При первом запуске после обновления Линза один раз покажет изменения между прежней и установленной версиями. «Понятно» закроет окно, а «Все патчноуты» откроет полную историю. Её также можно прочитать без интернета на вкладке «Патчноуты». Нажмите «Обновить» рядом с «Настройками» или используйте Alt+F11. Для установки версии 1.44.1 выберите «Актуальная стабильная» и нажмите «Установить и перезапустить». Тестовые сборки доступны в том же меню. Если клавиша занята другой программой, откройте главное окно Линзы и нажмите Alt+F11 в нём.
+При первом запуске после обновления Линза один раз покажет изменения между прежней и установленной версиями. «Понятно» закроет окно, а «Все патчноуты» откроет полную историю. Её также можно прочитать без интернета на вкладке «Патчноуты». Нажмите «Обновить» рядом с «Настройками» или используйте Alt+F11. Для установки версии 1.45.0 выберите «Актуальная стабильная» и нажмите «Установить и перезапустить». Тестовые сборки доступны в том же меню. Если клавиша занята другой программой, откройте главное окно Линзы и нажмите Alt+F11 в нём.
 
 Готовое обновление также устанавливается при полном выходе через меню значка в трее. Настройки сохраняются.
 
@@ -177,7 +239,7 @@
 
 ## Цены и диагностика
 
-В стабильной версии 1.44.1 откройте Inventory, Item Stash или контейнер в матче в английском интерфейсе 16:9. При обыске на 16:9 и 16:10 Линза также находит ячейки, когда видна лишь часть меню и таймер выхода закрывает Inventory. Глазик над конвертом письма, свитком рецепта или коробкой косметической схемы означает, что цену можно уточнить. Наведите курсор на ячейку и дождитесь игровой подсказки с названием. Если название однозначно и цена известна, на месте глазика появится сумма. При открытии окна цена появляется после того, как Линза дважды увидит предметы на тех же местах. При обыске цены видны над добычей слева, в том числе в окне с полосой прокрутки, и над вещами персонажа справа. Цена стопки показана цветными числами. Например, 9 серебра и 38 меди отображаются как серебряное «9» и медное «38». Пустые ячейки с серыми силуэтами остаются без цены. При закрытии меню или переходе на карту подписи исчезают независимо от назначенных в игре клавиш. При наведении на предмет в центре Item Stash цены остальных видимых вещей остаются на экране. Колесо мыши и нажатие на полосу прокрутки скрывают цены. После остановки списка Линза возвращает их к верхнему краю ячеек.
+В стабильной версии 1.45.0 откройте Inventory, Item Stash или контейнер в матче в английском интерфейсе 16:9. При обыске на 16:9 и 16:10 Линза также находит ячейки, когда видна лишь часть меню и таймер выхода закрывает Inventory. Глазик над конвертом письма, свитком рецепта или коробкой косметической схемы означает, что цену можно уточнить. Наведите курсор на ячейку и дождитесь игровой подсказки с названием. Если название однозначно и цена известна, на месте глазика появится сумма. При открытии окна цена появляется после того, как Линза дважды увидит предметы на тех же местах. При обыске цены видны над добычей слева, в том числе в окне с полосой прокрутки, и над вещами персонажа справа. Цена стопки показана цветными числами. Например, 9 серебра и 38 меди отображаются как серебряное «9» и медное «38». Пустые ячейки с серыми силуэтами остаются без цены. При закрытии меню или переходе на карту подписи исчезают независимо от назначенных в игре клавиш. При наведении на предмет в центре Item Stash цены остальных видимых вещей остаются на экране. Колесо мыши и нажатие на полосу прокрутки скрывают цены. После остановки списка Линза возвращает их к верхнему краю ячеек.
 
 Чтобы узнать цену рецепта или косметической схемы, наведите курсор на свиток и дождитесь подсказки с полным названием. Например, Longsword стоит 5 сер. 25 мед., а Metallurgist Recipe - Longsword — 52 сер. 50 мед. У двух вариантов Physician Recipe - Empusa’s Tonic совпадают название и редкость, поэтому точная цена по подсказке недоступна. [MetaForge](https://metaforge.app/hunger/database/all) · [Косметические схемы TH.GL](https://hunger.th.gl/db/schemas)
 
