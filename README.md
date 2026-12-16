@@ -55,6 +55,8 @@ Right-click an item in Inventory or Item Stash. Check the item name in the HUNGE
 
 Keep the pointer on the HUNGER LENS panel to finish your selection, even if the game menu disappears. Moving off the panel closes it once the game menu is gone. Press Esc or click outside to cancel.
 
+In a room, right-click an item and select Ping teammates. Everyone in the room with ping support sees the item name and your Hunger Lens nickname in your flag color at the top right for five seconds. Guests without an account appear by player number. A ping leaves F7 flags and favorites unchanged. You can send one ping per second. The nickname and item ID are encrypted. The sender sees a confirmation when the server accepts the ping. Update the host and teammates to 1.50.0 or later, then create a new room. Update standalone room servers too.
+
 A colored Subscription row shows where a shared mark came from. Select Hide for me or Restore mark to change just this item on the current character. For multiple lists, open Subscriptions and choose the list. You can also select the subscription and item in F6. Only the owner can change the published list.
 
 Press **F6** inside Inventory or Item Stash, or select **Favorites** on the map. Search for the English item name, select a category or create one, then choose **Add to favorites**. Pick a color for the corners of matching slots. Esc closes the panel.
@@ -184,6 +186,8 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 Щёлкните правой кнопкой мыши по предмету в инвентаре или хранилище. В блоке HUNGER LENS над или под игровым меню сверьте название и выберите «Добавить в избранное». Если категория одна, отметка сохранится сразу. Если их несколько, выберите нужную. Для отмеченного предмета доступны «Сменить категорию» при наличии других категорий и «Убрать из избранного». Изменения касаются личного списка текущего персонажа. Подписки и игровые закладки сохраняются. Если блок не появился, дождитесь подсказки с названием предмета и повторите щелчок или используйте F6.
 
 Оставьте курсор на панели HUNGER LENS, чтобы завершить выбор, даже если игровое меню исчезло. Когда вы уберёте курсор с панели, она закроется, если игровое меню уже исчезло. Для отмены нажмите Esc или щёлкните вне панели.
+
+В комнате щёлкните по предмету правой кнопкой и выберите «Пинг союзникам». Все напарники с поддержкой пингов на пять секунд увидят справа вверху название предмета и ваш ник Линзы цветом флажка. У гостя без аккаунта показывается номер игрока. Избранное и флажки F7 сохраняются. Можно отправить один пинг в секунду. Ник и код предмета шифруются. «Пинг отправлен» означает, что сервер принял сообщение. Обновите Линзу у владельца и напарников до 1.50.0 или новее и создайте новую комнату. Если используете отдельный сервер, обновите и его.
 
 Цветная строка «Подписка» показывает, из какого списка пришла отметка. Нажмите «Скрыть у себя» или «Вернуть отметку» для этого предмета у текущего персонажа. Если списков несколько, откройте «Подписки» и выберите нужный. В F6 можно выбрать подписку и предмет и нажать «Скрыть отметку» или «Вернуть отметку». Состав опубликованного списка меняет его владелец.
 
