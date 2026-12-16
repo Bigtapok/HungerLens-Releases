@@ -51,6 +51,8 @@ On the surface of Sarlat Farm, Sombre Forest or Jacques Bridge, open the in-game
 
 ### Favorites and shared lists
 
+Right-click an item in Inventory or Item Stash. Check the item name in the HUNGER LENS panel above or below the game menu and select Add to favorites. If you have a single category, the item is saved immediately. Otherwise, choose a category. Use Change category if you have another category, or Remove from favorites. Changes apply to the current character’s personal list. Subscriptions and in-game bookmarks stay intact. If the panel does not appear, wait for the item name tooltip and right-click again or use F6.
+
 Press **F6** inside Inventory or Item Stash, or select **Favorites** on the map. Search for the English item name, select a category or create one, then choose **Add to favorites**. Pick a color for the corners of matching slots. Esc closes the panel.
 
 Choose **Share → Publish → Copy code** for a personal category. Anyone with the code can preview it via **Add by code** and subscribe without an account. Publishing changes updates all subscribers under the same code. Each subscriber controls their own colors and visibility. Keep your owner backup key private. **Stop sharing** revokes the code.
@@ -174,6 +176,8 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 Перед переносом на другой ПК сохраните «Публикация…» → «Резервный ключ…» в надёжном месте. Никому не передавайте этот ключ, он даёт права владельца. На новом ПК используйте «Добавить по коду» → «Восстановить права по ключу…». При совпадении с личными предметами восстановите список в пустом профиле. Копирование профиля не переносит право обновлять исходную публикацию.
 
 ## Избранное
+
+Щёлкните правой кнопкой мыши по предмету в инвентаре или хранилище. В блоке HUNGER LENS над или под игровым меню сверьте название и выберите «Добавить в избранное». Если категория одна, отметка сохранится сразу. Если их несколько, выберите нужную. Для отмеченного предмета доступны «Сменить категорию» при наличии других категорий и «Убрать из избранного». Изменения касаются личного списка текущего персонажа. Подписки и игровые закладки сохраняются. Если блок не появился, дождитесь подсказки с названием предмета и повторите щелчок или используйте F6.
 
 На открытой игровой карте нажмите F6 и выберите «Избранное». Каталог откроется на месте фильтров в той же левой панели. Игра сохраняет фокус при вводе названия, выборе предмета и категории. Esc сначала закрывает раскрытый список. В хранилище, инвентаре и других игровых меню F6 сразу открывает список предметов. Если клавиша переназначена, используйте свою клавишу фильтров карты. Введите часть английского названия и найдите предмет по имени и миниатюре. Выберите строку, укажите категорию и нажмите «Добавить в избранное». Для отдельного списка, например «Крафт для Саши», нажмите «Создать…», введите название и выберите цвет из палитры или укажите код HEX, например #0080FF. Галочка в палитре показывает выбранный цвет. Нажмите «Сохранить». В списке справа от поиска можно открыть всё избранное или одну категорию. Для подробных изображений нажмите «Загрузить иконки Atlas». «Карта» или Esc возвращает из каталога к фильтрам. В хранилище Esc закрывает панель. При редактировании категории Esc сначала отменяет несохранённые изменения.
 
