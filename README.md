@@ -16,7 +16,7 @@ HUNGER is the first game supported by GameLens. The Windows app is called **Hung
 
 ## English
 
-Hunger Lens is a Windows companion for HUNGER. See estimated stack values, highlight items you want to keep and share map flags with up to two teammates. Guest mode works without an account.
+Hunger Lens is a Windows companion for HUNGER. See estimated stack values, highlight items you want to keep and share map flags with up to two teammates. Guest mode works without a nickname.
 
 ### Installation and language
 
@@ -37,8 +37,8 @@ Scarlet Return counts as a single item even when the slot has no quantity label.
 - At merchants, compare the price per item with its reference value. **Buy / ea.** uses the usual price for your reputation rank when available. **Sell / ea.** compares the merchant offer with the base price. If just one item type disagrees and at least four others give a unique rate, You sell shows that estimate. Otherwise conflicting rates appear as a range.
 - Choose a character in F6 before a raid. The main window shows that profile's name, total raids, extractions and failures on this PC. Keep the game in focus through the result screen. The title and XP footer count once. Missing both skips the raid. Resetting the inventory value has no effect on these counts.
 - Select By day in the main window or under HUNGER raids in GameLens. Since 1.53.0, each completed raid counts on the local PC date. Older results stay in the totals without dates. Combined results from before 1.52.0 remain separate. Renaming a profile keeps its results. A new, copied or restored profile starts fresh. Deleting a profile removes its local counters.
-- After sign-in, new raids sync automatically for all characters. Accepting the terms resumes previously paused uploads. Use the status below the counter to view progress or import prior local raids, including guest results, before the first sync. Sign out to keep new guest results local. Previously synced totals remain public.
-- Open Players on GameLens or add a nickname to https://gamelens-five.vercel.app/ to see total raids, extractions, failures and extraction rate. Stats in My squad opens that player’s page. Only the owner sees characters, local dates and UTC finish times in My account. Times start in 1.56.0.
+- After acceptance, new raids sync automatically, including guest raids. If the service is offline, Hunger Lens queues results and retries. When signing in to an existing account, choose Transfer raids and confirm to permanently add guest results. Signing out starts a fresh guest profile. Transfer any guest raids you want to keep before signing out.
+- Open Players on GameLens or add a name or eight-digit ID to https://gamelens-five.vercel.app/ to see total raids, extractions, failures and extraction rate. Stats in My squad opens that player’s page. Only the owner sees characters, local dates and UTC finish times in My account. Times start in 1.56.0.
 - Zoom in to separate nearby markers. A line leads back to the original location. Click the icon to open the corresponding object.
 - The first airship announcement starts a 20-minute estimate. If the second exit has not opened, an extra countdown from +08:00 follows. The estimate ends at 28 minutes or when the game clock appears. It clears as soon as Hunger Lens detects success or failure, even before the second airship arrives. If it carries over into another raid, use **Reset extraction timer** in the tray menu. **Skill timers** in Settings controls cooldown estimates.
 
@@ -73,7 +73,7 @@ To try Supabase Realtime, update every player to Hunger Lens 1.51.0 or later. In
 
 #### Team HUD · test
 
-Update all players to Hunger Lens 1.57.0 and join the same room. In Room, each player matches their flag to their in-game name color and checks Team HUD. A white flag pauses sharing. Cloudflare hosts need the updated client. Custom servers also need the updated relay.
+Update all players to Hunger Lens 1.58.0 and join the same room. In Room, each player matches their flag to their in-game name color and checks Team HUD. A white flag pauses sharing. Cloudflare hosts need the updated client. Custom servers also need the updated relay.
 
 Under each teammate’s name on the left you can see health, armor and the tactical (T) and ultimate (U) skill timers. The health bar, cross and HP number turn green while poisoned. The bar returns to red after an antidote or when the effect ends. The HUD hides when you open the inventory, open the map or switch windows. A check mark means ready. A dash means the timer is unknown. A red heart means downed. A green heart shows revive progress. If interrupted, the heart turns red again.
 
@@ -147,7 +147,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 ## Друзья, заявки и статусы
 
-Создайте аккаунт Линзы или войдите в свой. На вкладке «Друзья» нажмите «Мой ID», чтобы скопировать восемь цифр. Можно поделиться ими или строкой вида Саша#01234567. Личный ключ держите в секрете.
+Настройте профиль Линзы или войдите в свой. На вкладке «Друзья» нажмите «Мой ID», чтобы скопировать восемь цифр. Можно поделиться ими или строкой вида Саша#01234567. Личный ключ держите в секрете.
 
 Введите ID друга и нажмите «Отправить заявку». Другу нужно открыть «Друзья» → «Входящие», выбрать вас и нажать «Принять» или «Отклонить». Встречная заявка тоже требует подтверждения. Свою заявку можно отозвать в «Исходящих». Число рядом с названием вкладки учитывает заявки, приглашения в комнату, предложения категорий и изменения подписок.
 
@@ -163,7 +163,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 После принятия соглашения Линза автоматически передаёт статистику запусков, включая гостевые. Сервис учитывает день по UTC, версию, язык и факт входа по хешу идентификатора сеанса устройства. Отчёт о запуске не содержит ников, снимков или игровых данных.
 
-Играть можно в гостевом режиме. Для постоянного ID откройте «Аккаунт», введите ник и нажмите «Создать аккаунт». Допустимы 2–20 русских или латинских букв, цифры, дефис и знак _. При переименовании восемь цифр ID остаются прежними. Кнопка «Копировать ID» копирует только номер.
+После принятия соглашения при подключении вы получите восьмизначный гостевой ID. Профиль хранится в папке пользователя Windows и сохраняется при смене папки Линзы. В разделе «Аккаунт» введите ник и нажмите «Настроить профиль». ID и рейды сохранятся, общие итоги станут публичными. Допустимы 2–20 русских или латинских букв, цифры, дефис и знак _. Кнопка «Копировать ID» копирует только номер. Войти по нему нельзя.
 
 Сразу настройте восстановление доступа. В разделе «Личный ключ» нажмите «Скопировать ключ» и сохраните его в надёжном месте отдельно от ПК. Можно также привязать Discord, Steam или оба способа.
 
@@ -173,7 +173,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 На другом ПК выберите «Войти через Discord» или «Войти через Steam» для ранее привязанной записи. Можно также выбрать «Войти по ключу» и вставить 64 символа личного ключа. Если ключ утерян, на ПК с доступом к аккаунту можно выпустить новый. Прежний ключ перестанет действовать. Кнопка «Выйти» отключает только текущий ПК. Без ключа, привязки и доступа к прежнему ПК восстановить аккаунт по публичному ID нельзя.
 
-Один аккаунт действует для всех персонажей. После восстановления вернутся ник и ID. Откройте «Друзья», чтобы загрузить список и настройки видимости. Для переноса персонажей восстановите сохранённую облачную копию. Права на публикацию категорий и общие настройки остаются на ПК. Храните ключи категорий отдельно. Изменения с другого ПК можно получить кнопкой «Обновить данные». Вкладка «Аккаунт» обращается к серверу только по вашей команде.
+Один аккаунт действует для всех персонажей. После восстановления вернутся ник и ID. Откройте «Друзья», чтобы загрузить список и настройки видимости. Для переноса персонажей восстановите сохранённую облачную копию. Права на публикацию категорий и общие настройки остаются на ПК. Храните ключи категорий отдельно. Изменения с другого ПК можно получить кнопкой «Обновить данные».
 
 ## Таймеры навыков
 
@@ -223,9 +223,9 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 Нажмите «По дням» внизу главного окна или в разделе «Рейды HUNGER» в GameLens. С 1.53.0 день определяется по местной дате ПК в момент завершения рейда. Прежние итоги остаются без дат. Общие результаты до 1.52.0 хранятся отдельно. Переименование сохраняет счёт. Новый, скопированный или восстановленный из облака профиль начинает с нуля. При удалении профиля удаляются его местные счётчики.
 
-После входа новые рейды каждого персонажа синхронизируются автоматически. После принятия условий возобновится ранее приостановленная отправка. Под счётчиком нажмите на статус GameLens. Здесь можно проверить отправку или до первой синхронизации добавить прошлые рейды, включая гостевые. После выхода из аккаунта новые гостевые рейды сохраняются только на ПК. Ранее переданные итоги остаются открытыми.
+После принятия соглашения новые рейды автоматически синхронизируются и у гостей. Если сервис недоступен, Линза сохранит результаты на ПК и повторит отправку. При входе в существующий аккаунт выберите «Перенести рейды» и подтвердите добавление. Отменить перенос нельзя. Выполните его до выхода из аккаунта. При выходе создаётся новый гостевой профиль.
 
-На сайте GameLens откройте «Игроки» или допишите ник к адресу https://gamelens-five.vercel.app/. Всем видны число рейдов, успехи, провалы и доля успешных выходов. В разделе «Мой отряд» нажмите «Статистика» рядом с другом. Только владелец видит в кабинете персонажей, дни по местной дате ПК и время завершения новых рейдов в UTC с версии 1.56.0. Обновить данные можно кнопкой рядом с ником.
+На сайте GameLens откройте «Игроки» или допишите ник или восьмизначный ID к адресу https://gamelens-five.vercel.app/. Всем видны число рейдов, успехи, провалы и доля успешных выходов. В разделе «Мой отряд» нажмите «Статистика» рядом с другом. Только владелец видит в кабинете персонажей, дни по местной дате ПК и время завершения новых рейдов в UTC с версии 1.56.0. Обновить данные можно кнопкой рядом с ником.
 
 При приближении карты соседние предметы получают отдельные значки. Линия указывает исходное место. Нажмите на значок, чтобы открыть карточку выбранного объекта.
 
@@ -235,7 +235,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 Откройте игровую карту, нажмите F6 → «Рецепты» и отметьте нужный свиток. Наведите курсор на значок, чтобы увидеть шанс находки по таблице добычи и ближайший ориентир. Для Sapper’s Cuirass на Jacques Bridge стрелка вниз указывает на Jacques Folly. Точку можно скрыть галочкой «Подземные рецепты».
 
-**[Версия 1.57.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.57.0)** показывает снимки объектов карты, цены предметов, квесты, места сбора и добычи, флажки команды и направления на компасе. Линза распознаёт изображение на экране. Карта и цены основаны на [Hunger Atlas](https://hunger.doctor-games.com/).
+**[Версия 1.58.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.58.0)** показывает снимки объектов карты, цены предметов, квесты, места сбора и добычи, флажки команды и направления на компасе. Линза распознаёт изображение на экране. Карта и цены основаны на [Hunger Atlas](https://hunger.doctor-games.com/).
 
 В F6 откройте «Вся добыча» → «Двор и поле» → Chicken Coop. На Sarlat Farm теперь 26 возможных мест, на Sombre Forest — 6, на Jacques Bridge — 27. Наведите курсор на материал, чтобы увидеть уровень профессии, выход за сбор и шанс появления одного узла. В карточках двух заданий доступна ссылка «Открыть гайд в браузере».
 
@@ -243,7 +243,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 [История версий и инструкция по обновлению](https://github.com/Bigtapok/HungerLens-Releases/blob/main/CHANGELOG.md)
 
-При первом запуске после обновления Линза один раз покажет изменения между прежней и установленной версиями. «Понятно» закроет окно, а «Все патчноуты» откроет полную историю. Её также можно прочитать без интернета на вкладке «Патчноуты». Нажмите «Обновить» рядом с «Настройками» или используйте Alt+F11. Для установки версии 1.57.0 выберите «Актуальная стабильная» и нажмите «Установить и перезапустить». Тестовые сборки доступны в том же меню. Если клавиша занята другой программой, откройте главное окно Линзы и нажмите Alt+F11 в нём.
+При первом запуске после обновления Линза один раз покажет изменения между прежней и установленной версиями. «Понятно» закроет окно, а «Все патчноуты» откроет полную историю. Её также можно прочитать без интернета на вкладке «Патчноуты». Нажмите «Обновить» рядом с «Настройками» или используйте Alt+F11. Для установки версии 1.58.0 выберите «Актуальная стабильная» и нажмите «Установить и перезапустить». Тестовые сборки доступны в том же меню. Если клавиша занята другой программой, откройте главное окно Линзы и нажмите Alt+F11 в нём.
 
 Готовое обновление также устанавливается при полном выходе через меню значка в трее. Настройки сохраняются.
 
@@ -304,7 +304,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 #### Командный HUD · тест
 
-Обновите Линзу до 1.57.0 у всех участников. Войдите в одну комнату. На вкладке «Комната» каждый выбирает цвет своего игрового ника и включает «Командный HUD». С белым флажком обмен приостановлен. Для Cloudflare нужен обновлённый клиент у владельца, для своего сервера нужен обновлённый сервер.
+Обновите Линзу до 1.58.0 у всех участников. Войдите в одну комнату. На вкладке «Комната» каждый выбирает цвет своего игрового ника и включает «Командный HUD». С белым флажком обмен приостановлен. Для Cloudflare нужен обновлённый клиент у владельца, для своего сервера нужен обновлённый сервер.
 
 Под никами союзников слева видны здоровье, броня и время до готовности тактического (Т) и ультимативного (У) навыков. При отравлении полоса, крест и число HP становятся зелёными. После антидота или окончания эффекта полоса снова красная. При открытии инвентаря и карты или смене окна HUD скрывается. Галочка означает готовность, прочерк — что таймер пока неизвестен. Красное сердце показывает нокаут, зелёное — процент подъёма. При прерывании снова появится красное сердце.
 
@@ -326,7 +326,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 ## Цены и диагностика
 
-В стабильной версии 1.57.0 откройте Inventory, Item Stash или контейнер в матче в английском интерфейсе 16:9. При обыске на 16:9 и 16:10 Линза также находит ячейки, когда видна лишь часть меню и таймер выхода закрывает Inventory. Глазик над конвертом письма, свитком рецепта или коробкой косметической схемы означает, что цену можно уточнить. Наведите курсор на ячейку и дождитесь игровой подсказки с названием. Если название однозначно и цена известна, на месте глазика появится сумма. При открытии окна цена появляется после того, как Линза дважды увидит предметы на тех же местах. При обыске цены видны над добычей слева, в том числе в окне с полосой прокрутки, и над вещами персонажа справа. Цена стопки показана цветными числами. Например, 9 серебра и 38 меди отображаются как серебряное «9» и медное «38». Пустые ячейки с серыми силуэтами остаются без цены. При закрытии меню или переходе на карту подписи исчезают независимо от назначенных в игре клавиш. При наведении на предмет в центре Item Stash цены остальных видимых вещей остаются на экране. Колесо мыши и нажатие на полосу прокрутки скрывают цены. После остановки списка Линза возвращает их к верхнему краю ячеек.
+В стабильной версии 1.58.0 откройте Inventory, Item Stash или контейнер в матче в английском интерфейсе 16:9. При обыске на 16:9 и 16:10 Линза также находит ячейки, когда видна лишь часть меню и таймер выхода закрывает Inventory. Глазик над конвертом письма, свитком рецепта или коробкой косметической схемы означает, что цену можно уточнить. Наведите курсор на ячейку и дождитесь игровой подсказки с названием. Если название однозначно и цена известна, на месте глазика появится сумма. При открытии окна цена появляется после того, как Линза дважды увидит предметы на тех же местах. При обыске цены видны над добычей слева, в том числе в окне с полосой прокрутки, и над вещами персонажа справа. Цена стопки показана цветными числами. Например, 9 серебра и 38 меди отображаются как серебряное «9» и медное «38». Пустые ячейки с серыми силуэтами остаются без цены. При закрытии меню или переходе на карту подписи исчезают независимо от назначенных в игре клавиш. При наведении на предмет в центре Item Stash цены остальных видимых вещей остаются на экране. Колесо мыши и нажатие на полосу прокрутки скрывают цены. После остановки списка Линза возвращает их к верхнему краю ячеек.
 
 Линза учитывает Scarlet Return как один предмет, даже когда в ячейке нет цифры количества. Она добавляет к сумме «При себе» 1 золотую, 16 серебряных и 83 медные монеты.
 
