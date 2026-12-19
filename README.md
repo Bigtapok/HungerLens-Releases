@@ -12,7 +12,7 @@ HUNGER is the first game supported by GameLens. The Windows app is called **Hung
 
 Нажмите на **глобус** в правом верхнем углу главного окна и выберите **Русский** или **English**. Галочка отмечает текущий язык. Перед подтверждением сохраните правки и завершите сеанс в комнате. Линза перезапустится и запомнит выбор для вашей учётной записи Windows. В установщике язык меняется сразу.
 
-На русской Windows и при обновлении с сохранёнными настройками или историей версий Линза открывается на русском. При первой установке на остальных системах — на английском. Язык Линзы не меняет распознавание. Для него нужны английский интерфейс HUNGER и английский компонент Windows OCR.
+Первое окно Линзы откроется на английском. Прочитайте соглашение, при желании нажмите «Русский». Чтобы начать, нажмите «Принять и продолжить». Отказ, Esc или крестик закроют приложение. Выбор запоминается для пользователя Windows до новой редакции условий. Перечитать их можно в разделе «Настройки» → «Соглашение» или на сайте https://gamelens-five.vercel.app/ru/terms/. Для распознавания нужны английский интерфейс HUNGER и английский компонент Windows OCR.
 
 ## English
 
@@ -20,9 +20,9 @@ Hunger Lens is a Windows companion for HUNGER. See estimated stack values, highl
 
 ### Installation and language
 
-1. Extract the entire ZIP into a folder you can write to. Run `HungerLens-Setup.exe`. Select **English** if the installer opens in Russian. It checks .NET Framework 4.8 and English text recognition. Choose **Install missing components** if needed.
+1. Extract the entire ZIP into a folder you can write to. Run `HungerLens-Setup.exe`. It checks .NET Framework 4.8 and English text recognition. Choose **Install missing components** if needed.
 2. Select **Open Hunger Lens** or double-click `HungerLens.exe` after setup. Run HUNGER in English in windowed or borderless mode. The game language and Windows English OCR are required for text recognition in either interface language.
-3. On a first installation the app uses Russian on Russian Windows and English elsewhere. Existing installations with saved settings or update history keep Russian. Click the **globe** in the top right corner of the main window and choose **Русский** or **English**. A check mark shows the current language. Save edits and leave your room before confirming the restart. The installer changes language immediately. Your choice stays on this Windows account.
+3. The agreement opens in English. Choose Русский to read it in Russian. Select Accept and continue to start. Decline, Esc or closing the dialog exits Hunger Lens. The same Windows profile remembers your acceptance across updates until a new revision. Review the terms in Settings → User agreement or at https://gamelens-five.vercel.app/en/terms/. Change the app language using the globe in the top right corner and confirm the restart. Existing language preferences are preserved unless you change them.
 
 Closing the main window hides it in the system tray. Click the magnifying glass to reopen it. Right-click it and select **Exit** to quit.
 
@@ -37,7 +37,7 @@ Scarlet Return counts as a single item even when the slot has no quantity label.
 - At merchants, compare the price per item with its reference value. **Buy / ea.** uses the usual price for your reputation rank when available. **Sell / ea.** compares the merchant offer with the base price. If just one item type disagrees and at least four others give a unique rate, You sell shows that estimate. Otherwise conflicting rates appear as a range.
 - Choose a character in F6 before a raid. The main window shows that profile's name, total raids, extractions and failures on this PC. Keep the game in focus through the result screen. The title and XP footer count once. Missing both skips the raid. Resetting the inventory value has no effect on these counts.
 - Select By day in the main window or under HUNGER raids in GameLens. Since 1.53.0, each completed raid counts on the local PC date. Older results stay in the totals without dates. Combined results from before 1.52.0 remain separate. Renaming a profile keeps its results. A new, copied or restored profile starts fresh. Deleting a profile removes its local counters.
-- Signed-in characters now sync new raids automatically. Below the counter, check sync, disable it or add past raids (including guest results) before the first upload. Previously disabled profiles stay off. Retries work offline once the connection returns. Synced totals remain public even after you turn off sync.
+- After sign-in, new raids sync automatically for all characters. Accepting the terms resumes previously paused uploads. Use the status below the counter to view progress or import prior local raids, including guest results, before the first sync. Sign out to keep new guest results local. Previously synced totals remain public.
 - Open Players on GameLens or add a nickname to https://gamelens-five.vercel.app/ to see total raids, extractions, failures and extraction rate. Stats in My squad opens that player’s page. Only the owner sees characters, local dates and UTC finish times in My account. Times start in 1.56.0.
 - Zoom in to separate nearby markers. A line leads back to the original location. Click the icon to open the corresponding object.
 - The first airship announcement starts a 20-minute estimate. If the second exit has not opened, an extra countdown from +08:00 follows. The estimate ends at 28 minutes or when the game clock appears. It clears as soon as Hunger Lens detects success or failure, even before the second airship arrives. If it carries over into another raid, use **Reset extraction timer** in the tray menu. **Skill timers** in Settings controls cooldown estimates.
@@ -73,7 +73,7 @@ To try Supabase Realtime, update every player to Hunger Lens 1.51.0 or later. In
 
 #### Team HUD · test
 
-Update all players to Hunger Lens 1.56.0 and join the same room. In Room, each player matches their flag to their in-game name color and checks Team HUD. A white flag pauses sharing. Cloudflare hosts need the updated client. Custom servers also need the updated relay.
+Update all players to Hunger Lens 1.57.0 and join the same room. In Room, each player matches their flag to their in-game name color and checks Team HUD. A white flag pauses sharing. Cloudflare hosts need the updated client. Custom servers also need the updated relay.
 
 Under each teammate’s name on the left you can see health, armor and the tactical (T) and ultimate (U) skill timers. The health bar, cross and HP number turn green while poisoned. The bar returns to red after an antidote or when the effect ends. The HUD hides when you open the inventory, open the map or switch windows. A check mark means ready. A dash means the timer is unknown. A red heart means downed. A green heart shows revive progress. If interrupted, the heart turns red again.
 
@@ -91,7 +91,7 @@ If the Cloudflare address is missing from DNS, Hunger Lens waits up to six minut
 
 Choose Account → Sign in. On gamelens-five.vercel.app, use a linked Steam or Discord account, your private key or create an account. When registering, save your key before confirming. The website only shows it once. Never share keys, codes or sign-in links. Only approve requests you started on this PC. Check the name and ID, then select Confirm desktop sign-in within ten minutes. If the return is blocked, select Enter code manually in Hunger Lens. On shared PCs, sign out of both the website and the app. Sign-in leaves local characters intact.
 
-Share app launch statistics is off by default. If enabled, including in guest mode, the service records launch days in UTC, version, language and sign-in status under a hash of the device’s guest ID. This excludes names, screenshots and game data. Uncheck the option under Account to stop sending statistics.
+After acceptance, Hunger Lens automatically reports launches, including guest launches. The service records the UTC day, version, language and sign-in status using a hash of the device session ID. Launch reports do not include nicknames, screenshots or game data.
 
 In **Account**, choose a display name to get an ID. Save your private recovery key somewhere safe or link Steam or Discord before signing out. Confirm sign-in in a browser on the same PC. If the browser does not return to the app, enter the one-time code manually. Never share sign-in codes or keys.
 
@@ -161,7 +161,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 На вкладке «Аккаунт» нажмите «Войти в аккаунт». На сайте gamelens-five.vercel.app войдите через ранее привязанный Steam или Discord, используйте личный ключ или создайте аккаунт. При регистрации сохраните ключ до подтверждения. Сайт показывает его один раз. Не пересылайте ключи, коды и ссылки входа. Подтверждайте только собственный запрос с этого ПК. Проверьте ник и ID, затем нажмите «Подтвердить вход в Линзу». На всё есть 10 минут. Если возврат заблокирован, выберите «Ввести код вручную» в Линзе. Вход на сайте и в Линзе независим. На общем ПК выйдите из обоих. Вход не заменяет локальных персонажей.
 
-«Отправлять статистику запусков» выключено по умолчанию. Если включить, даже в гостевом режиме сервис учитывает дни запусков по UTC, версию, язык и факт входа. Для подсчёта повторных запусков используется хеш идентификатора гостевой сессии устройства. Без ников, снимков и игровых данных. Отключите галочку на вкладке «Аккаунт», чтобы прекратить отправку.
+После принятия соглашения Линза автоматически передаёт статистику запусков, включая гостевые. Сервис учитывает день по UTC, версию, язык и факт входа по хешу идентификатора сеанса устройства. Отчёт о запуске не содержит ников, снимков или игровых данных.
 
 Играть можно в гостевом режиме. Для постоянного ID откройте «Аккаунт», введите ник и нажмите «Создать аккаунт». Допустимы 2–20 русских или латинских букв, цифры, дефис и знак _. При переименовании восемь цифр ID остаются прежними. Кнопка «Копировать ID» копирует только номер.
 
@@ -223,7 +223,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 Нажмите «По дням» внизу главного окна или в разделе «Рейды HUNGER» в GameLens. С 1.53.0 день определяется по местной дате ПК в момент завершения рейда. Прежние итоги остаются без дат. Общие результаты до 1.52.0 хранятся отдельно. Переименование сохраняет счёт. Новый, скопированный или восстановленный из облака профиль начинает с нуля. При удалении профиля удаляются его местные счётчики.
 
-После входа новые рейды каждого персонажа синхронизируются автоматически. Под счётчиком нажмите на статус GameLens. Здесь можно отключить отправку или до первой синхронизации добавить прошлые рейды, включая гостевые. Если вы ранее отключили синхронизацию, выбор сохранится. После восстановления связи отправка повторится. Ранее переданные итоги остаются открытыми.
+После входа новые рейды каждого персонажа синхронизируются автоматически. После принятия условий возобновится ранее приостановленная отправка. Под счётчиком нажмите на статус GameLens. Здесь можно проверить отправку или до первой синхронизации добавить прошлые рейды, включая гостевые. После выхода из аккаунта новые гостевые рейды сохраняются только на ПК. Ранее переданные итоги остаются открытыми.
 
 На сайте GameLens откройте «Игроки» или допишите ник к адресу https://gamelens-five.vercel.app/. Всем видны число рейдов, успехи, провалы и доля успешных выходов. В разделе «Мой отряд» нажмите «Статистика» рядом с другом. Только владелец видит в кабинете персонажей, дни по местной дате ПК и время завершения новых рейдов в UTC с версии 1.56.0. Обновить данные можно кнопкой рядом с ником.
 
@@ -235,7 +235,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 Откройте игровую карту, нажмите F6 → «Рецепты» и отметьте нужный свиток. Наведите курсор на значок, чтобы увидеть шанс находки по таблице добычи и ближайший ориентир. Для Sapper’s Cuirass на Jacques Bridge стрелка вниз указывает на Jacques Folly. Точку можно скрыть галочкой «Подземные рецепты».
 
-**[Версия 1.56.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.56.0)** показывает снимки объектов карты, цены предметов, квесты, места сбора и добычи, флажки команды и направления на компасе. Линза распознаёт изображение на экране. Карта и цены основаны на [Hunger Atlas](https://hunger.doctor-games.com/).
+**[Версия 1.57.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.57.0)** показывает снимки объектов карты, цены предметов, квесты, места сбора и добычи, флажки команды и направления на компасе. Линза распознаёт изображение на экране. Карта и цены основаны на [Hunger Atlas](https://hunger.doctor-games.com/).
 
 В F6 откройте «Вся добыча» → «Двор и поле» → Chicken Coop. На Sarlat Farm теперь 26 возможных мест, на Sombre Forest — 6, на Jacques Bridge — 27. Наведите курсор на материал, чтобы увидеть уровень профессии, выход за сбор и шанс появления одного узла. В карточках двух заданий доступна ссылка «Открыть гайд в браузере».
 
@@ -243,7 +243,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 [История версий и инструкция по обновлению](https://github.com/Bigtapok/HungerLens-Releases/blob/main/CHANGELOG.md)
 
-При первом запуске после обновления Линза один раз покажет изменения между прежней и установленной версиями. «Понятно» закроет окно, а «Все патчноуты» откроет полную историю. Её также можно прочитать без интернета на вкладке «Патчноуты». Нажмите «Обновить» рядом с «Настройками» или используйте Alt+F11. Для установки версии 1.56.0 выберите «Актуальная стабильная» и нажмите «Установить и перезапустить». Тестовые сборки доступны в том же меню. Если клавиша занята другой программой, откройте главное окно Линзы и нажмите Alt+F11 в нём.
+При первом запуске после обновления Линза один раз покажет изменения между прежней и установленной версиями. «Понятно» закроет окно, а «Все патчноуты» откроет полную историю. Её также можно прочитать без интернета на вкладке «Патчноуты». Нажмите «Обновить» рядом с «Настройками» или используйте Alt+F11. Для установки версии 1.57.0 выберите «Актуальная стабильная» и нажмите «Установить и перезапустить». Тестовые сборки доступны в том же меню. Если клавиша занята другой программой, откройте главное окно Линзы и нажмите Alt+F11 в нём.
 
 Готовое обновление также устанавливается при полном выходе через меню значка в трее. Настройки сохраняются.
 
@@ -304,7 +304,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 #### Командный HUD · тест
 
-Обновите Линзу до 1.56.0 у всех участников. Войдите в одну комнату. На вкладке «Комната» каждый выбирает цвет своего игрового ника и включает «Командный HUD». С белым флажком обмен приостановлен. Для Cloudflare нужен обновлённый клиент у владельца, для своего сервера нужен обновлённый сервер.
+Обновите Линзу до 1.57.0 у всех участников. Войдите в одну комнату. На вкладке «Комната» каждый выбирает цвет своего игрового ника и включает «Командный HUD». С белым флажком обмен приостановлен. Для Cloudflare нужен обновлённый клиент у владельца, для своего сервера нужен обновлённый сервер.
 
 Под никами союзников слева видны здоровье, броня и время до готовности тактического (Т) и ультимативного (У) навыков. При отравлении полоса, крест и число HP становятся зелёными. После антидота или окончания эффекта полоса снова красная. При открытии инвентаря и карты или смене окна HUD скрывается. Галочка означает готовность, прочерк — что таймер пока неизвестен. Красное сердце показывает нокаут, зелёное — процент подъёма. При прерывании снова появится красное сердце.
 
@@ -326,7 +326,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 ## Цены и диагностика
 
-В стабильной версии 1.56.0 откройте Inventory, Item Stash или контейнер в матче в английском интерфейсе 16:9. При обыске на 16:9 и 16:10 Линза также находит ячейки, когда видна лишь часть меню и таймер выхода закрывает Inventory. Глазик над конвертом письма, свитком рецепта или коробкой косметической схемы означает, что цену можно уточнить. Наведите курсор на ячейку и дождитесь игровой подсказки с названием. Если название однозначно и цена известна, на месте глазика появится сумма. При открытии окна цена появляется после того, как Линза дважды увидит предметы на тех же местах. При обыске цены видны над добычей слева, в том числе в окне с полосой прокрутки, и над вещами персонажа справа. Цена стопки показана цветными числами. Например, 9 серебра и 38 меди отображаются как серебряное «9» и медное «38». Пустые ячейки с серыми силуэтами остаются без цены. При закрытии меню или переходе на карту подписи исчезают независимо от назначенных в игре клавиш. При наведении на предмет в центре Item Stash цены остальных видимых вещей остаются на экране. Колесо мыши и нажатие на полосу прокрутки скрывают цены. После остановки списка Линза возвращает их к верхнему краю ячеек.
+В стабильной версии 1.57.0 откройте Inventory, Item Stash или контейнер в матче в английском интерфейсе 16:9. При обыске на 16:9 и 16:10 Линза также находит ячейки, когда видна лишь часть меню и таймер выхода закрывает Inventory. Глазик над конвертом письма, свитком рецепта или коробкой косметической схемы означает, что цену можно уточнить. Наведите курсор на ячейку и дождитесь игровой подсказки с названием. Если название однозначно и цена известна, на месте глазика появится сумма. При открытии окна цена появляется после того, как Линза дважды увидит предметы на тех же местах. При обыске цены видны над добычей слева, в том числе в окне с полосой прокрутки, и над вещами персонажа справа. Цена стопки показана цветными числами. Например, 9 серебра и 38 меди отображаются как серебряное «9» и медное «38». Пустые ячейки с серыми силуэтами остаются без цены. При закрытии меню или переходе на карту подписи исчезают независимо от назначенных в игре клавиш. При наведении на предмет в центре Item Stash цены остальных видимых вещей остаются на экране. Колесо мыши и нажатие на полосу прокрутки скрывают цены. После остановки списка Линза возвращает их к верхнему краю ячеек.
 
 Линза учитывает Scarlet Return как один предмет, даже когда в ячейке нет цифры количества. Она добавляет к сумме «При себе» 1 золотую, 16 серебряных и 83 медные монеты.
 
