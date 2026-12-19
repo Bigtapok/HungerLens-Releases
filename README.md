@@ -69,11 +69,11 @@ Choose **Share → Publish → Copy code** for a personal category. Anyone with 
 
 ### Rooms, friends and accounts
 
-Update all players to 1.59.0. Open Room → Create room and choose Copy code. Send the code privately to up to two teammates or invite friends directly. Under Join with code, enter a code like K7MP-4XTD-9RWH and select Join. Spaces, hyphens and letter case are optional for short codes. The room closes when the host leaves.
+Update all players to 1.59.1. Open Room → Create room and choose Copy code. Send the code privately to up to two teammates or invite friends directly. Under Join with code, enter a code like K7MP-4XTD-9RWH and select Join. Spaces, hyphens and letter case are optional for short codes. The room closes when the host leaves.
 
 #### Team HUD · test
 
-Update all players to Hunger Lens 1.59.0 and join the same room. In Room, each player matches their flag to their in-game name color and checks Team HUD. A white flag pauses sharing. Cloudflare hosts need the updated client. Custom servers also need the updated relay.
+Update all players to Hunger Lens 1.59.1 and join the same room. In Room, each player matches their flag to their in-game name color and checks Team HUD. A white flag pauses sharing. Cloudflare hosts need the updated client. Custom servers also need the updated relay.
 
 Under each teammate’s name on the left you can see health, armor and the tactical (T) and ultimate (U) skill timers. The health bar, cross and HP number turn green while poisoned. The bar returns to red after an antidote or when the effect ends. The HUD hides when you open the inventory, open the map or switch windows. A check mark means ready. A dash means the timer is unknown. A red heart means downed. A green heart shows revive progress. If interrupted, the heart turns red again.
 
@@ -89,7 +89,7 @@ Up to three players can share flags and item pings. Map filters and quest progre
 
 If the Cloudflare address is missing from DNS, Hunger Lens waits up to six minutes and shows the current status. Leave it running or select Cancel. The invitation appears once the connection is verified.
 
-Choose Account → Sign in. On gamelens-five.vercel.app, use a linked Steam or Discord account, your private key or create an account. When registering, save your key before confirming. The website only shows it once. Never share keys, codes or sign-in links. Only approve requests you started on this PC. Check the name and ID, then select Confirm desktop sign-in within ten minutes. If the return is blocked, select Enter code manually in Hunger Lens. On shared PCs, sign out of both the website and the app. Sign-in leaves local characters intact.
+Select the person icon to the left of the globe to open Account. Select it again to return to the previous tab. To use an existing account, choose Sign in. On gamelens-five.vercel.app, use a linked Steam or Discord account, your private key or create an account. When registering, save your key before confirming. The website only shows it once. Never share keys, codes or sign-in links. Only approve requests you started on this PC. Check the name and ID, then select Confirm desktop sign-in within ten minutes. If the return is blocked, select Enter code manually in Hunger Lens. On shared PCs, sign out of both the website and the app. Sign-in leaves local characters intact.
 
 After acceptance, Hunger Lens automatically reports launches, including guest launches. The service records the UTC day, version, language and sign-in status using a hash of the device session ID. Launch reports do not include nicknames, screenshots or game data.
 
@@ -159,7 +159,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 ## Аккаунт Линзы
 
-На вкладке «Аккаунт» нажмите «Войти в аккаунт». На сайте gamelens-five.vercel.app войдите через ранее привязанный Steam или Discord, используйте личный ключ или создайте аккаунт. При регистрации сохраните ключ до подтверждения. Сайт показывает его один раз. Не пересылайте ключи, коды и ссылки входа. Подтверждайте только собственный запрос с этого ПК. Проверьте ник и ID, затем нажмите «Подтвердить вход в Линзу». На всё есть 10 минут. Если возврат заблокирован, выберите «Ввести код вручную» в Линзе. Вход на сайте и в Линзе независим. На общем ПК выйдите из обоих. Вход не заменяет локальных персонажей.
+Нажмите на значок человека слева от глобуса, чтобы открыть «Аккаунт». Повторное нажатие вернёт вас на предыдущую вкладку. Для входа в существующий аккаунт нажмите «Войти в аккаунт». На сайте gamelens-five.vercel.app войдите через ранее привязанный Steam или Discord, используйте личный ключ или создайте аккаунт. При регистрации сохраните ключ до подтверждения. Сайт показывает его один раз. Не пересылайте ключи, коды и ссылки входа. Подтверждайте только собственный запрос с этого ПК. Проверьте ник и ID, затем нажмите «Подтвердить вход в Линзу». На всё есть 10 минут. Если возврат заблокирован, выберите «Ввести код вручную» в Линзе. Вход на сайте и в Линзе независим. На общем ПК выйдите из обоих. Вход не заменяет локальных персонажей.
 
 После принятия соглашения Линза автоматически передаёт статистику запусков, включая гостевые. Сервис учитывает день по UTC, версию, язык и факт входа по хешу идентификатора сеанса устройства. Отчёт о запуске не содержит ников, снимков или игровых данных.
 
@@ -167,7 +167,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 Сразу настройте восстановление доступа. В разделе «Аккаунт» → «Доступ и данные» → «Личный ключ» нажмите «Скопировать ключ» и сохраните его в надёжном месте отдельно от ПК. Можно также привязать Discord, Steam или оба способа.
 
-Нажмите «Привязать» и подтвердите действие в браузере на этом же ПК. Линза автоматически получит ответ и откроет вкладку «Аккаунт». Проверьте результат в приложении. Если рядом с сервисом появилось «Отвязать», привязка выполнена. Для входа используется тот же порядок. Браузерную вкладку можно закрыть после передачи подтверждения.
+Нажмите «Привязать» и подтвердите действие в браузере на этом же ПК. Линза автоматически получит ответ и откроет раздел «Аккаунт». Проверьте результат в приложении. Если рядом с сервисом появилось «Отвязать», привязка выполнена. Для входа используется тот же порядок. Браузерную вкладку можно закрыть после передачи подтверждения.
 
 На подтверждение есть 10 минут. Если браузер показал код, нажмите «Ввести код вручную» в Линзе и вставьте код. Если браузер заблокировал возврат на локальный адрес, выберите «Ввести код вручную» → «Начать заново с кодом». Никому не передавайте личный ключ и одноразовые коды.
 
@@ -235,7 +235,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 Откройте игровую карту, нажмите F6 → «Рецепты» и отметьте нужный свиток. Наведите курсор на значок, чтобы увидеть шанс находки по таблице добычи и ближайший ориентир. Для Sapper’s Cuirass на Jacques Bridge стрелка вниз указывает на Jacques Folly. Точку можно скрыть галочкой «Подземные рецепты».
 
-**[Версия 1.59.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.59.0)** показывает снимки объектов карты, цены предметов, квесты, места сбора и добычи, флажки команды и направления на компасе. Линза распознаёт изображение на экране. Карта и цены основаны на [Hunger Atlas](https://hunger.doctor-games.com/).
+**[Версия 1.59.1](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.59.1)** показывает снимки объектов карты, цены предметов, квесты, места сбора и добычи, флажки команды и направления на компасе. Линза распознаёт изображение на экране. Карта и цены основаны на [Hunger Atlas](https://hunger.doctor-games.com/).
 
 В F6 откройте «Вся добыча» → «Двор и поле» → Chicken Coop. На Sarlat Farm теперь 26 возможных мест, на Sombre Forest — 6, на Jacques Bridge — 27. Наведите курсор на материал, чтобы увидеть уровень профессии, выход за сбор и шанс появления одного узла. В карточках двух заданий доступна ссылка «Открыть гайд в браузере».
 
@@ -243,7 +243,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 [История версий и инструкция по обновлению](https://github.com/Bigtapok/HungerLens-Releases/blob/main/CHANGELOG.md)
 
-При первом запуске после обновления Линза один раз покажет изменения между прежней и установленной версиями. «Понятно» закроет окно, а «Все патчноуты» откроет полную историю. Её также можно прочитать без интернета на вкладке «Патчноуты». Нажмите «Обновить» рядом с «Настройками» или используйте Alt+F11. Для установки версии 1.59.0 выберите «Актуальная стабильная» и нажмите «Установить и перезапустить». Тестовые сборки доступны в том же меню. Если клавиша занята другой программой, откройте главное окно Линзы и нажмите Alt+F11 в нём.
+При первом запуске после обновления Линза один раз покажет изменения между прежней и установленной версиями. «Понятно» закроет окно, а «Все патчноуты» откроет полную историю. Её также можно прочитать без интернета на вкладке «Патчноуты». Нажмите «Обновить» рядом с «Настройками» или используйте Alt+F11. Для установки версии 1.59.1 выберите «Актуальная стабильная» и нажмите «Установить и перезапустить». Тестовые сборки доступны в том же меню. Если клавиша занята другой программой, откройте главное окно Линзы и нажмите Alt+F11 в нём.
 
 Готовое обновление также устанавливается при полном выходе через меню значка в трее. Настройки сохраняются.
 
@@ -300,11 +300,11 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 На вкладке «Комната» нажмите «Создать комнату» → «Копировать код». Отправьте код лично одному или двум напарникам. Под «Войти по коду» введите код вида K7MP-4XTD-9RWH и нажмите «Войти». Регистр букв и дефисы в коротком коде можно пропустить. Линза владельца должна оставаться запущенной. Владелец получает № 1, гости — № 2 и № 3. Все начинают с белым флажком. Каждый может занять жёлтый, синий или зелёный цвет. Белый освобождает прежний цвет.
 
-Для коротких кодов обновите Линзу до 1.59.0 у всех участников. В открытой комнате Линза продлевает код автоматически. Через 20 минут после последнего продления код истекает. Если сервис кодов недоступен, скопируйте длинный запасной код целиком с сохранением регистра. Прежние приглашения тоже работают.
+Для коротких кодов обновите Линзу до 1.59.1 у всех участников. В открытой комнате Линза продлевает код автоматически. Через 20 минут после последнего продления код истекает. Если сервис кодов недоступен, скопируйте длинный запасной код целиком с сохранением регистра. Прежние приглашения тоже работают.
 
 #### Командный HUD · тест
 
-Обновите Линзу до 1.59.0 у всех участников. Войдите в одну комнату. На вкладке «Комната» каждый выбирает цвет своего игрового ника и включает «Командный HUD». С белым флажком обмен приостановлен. Для Cloudflare нужен обновлённый клиент у владельца, для своего сервера нужен обновлённый сервер.
+Обновите Линзу до 1.59.1 у всех участников. Войдите в одну комнату. На вкладке «Комната» каждый выбирает цвет своего игрового ника и включает «Командный HUD». С белым флажком обмен приостановлен. Для Cloudflare нужен обновлённый клиент у владельца, для своего сервера нужен обновлённый сервер.
 
 Под никами союзников слева видны здоровье, броня и время до готовности тактического (Т) и ультимативного (У) навыков. При отравлении полоса, крест и число HP становятся зелёными. После антидота или окончания эффекта полоса снова красная. При открытии инвентаря и карты или смене окна HUD скрывается. Галочка означает готовность, прочерк — что таймер пока неизвестен. Красное сердце показывает нокаут, зелёное — процент подъёма. При прерывании снова появится красное сердце.
 
@@ -326,7 +326,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 ## Цены и диагностика
 
-В стабильной версии 1.59.0 откройте Inventory, Item Stash или контейнер в матче в английском интерфейсе 16:9. При обыске на 16:9 и 16:10 Линза также находит ячейки, когда видна лишь часть меню и таймер выхода закрывает Inventory. Глазик над конвертом письма, свитком рецепта или коробкой косметической схемы означает, что цену можно уточнить. Наведите курсор на ячейку и дождитесь игровой подсказки с названием. Если название однозначно и цена известна, на месте глазика появится сумма. При открытии окна цена появляется после того, как Линза дважды увидит предметы на тех же местах. При обыске цены видны над добычей слева, в том числе в окне с полосой прокрутки, и над вещами персонажа справа. Цена стопки показана цветными числами. Например, 9 серебра и 38 меди отображаются как серебряное «9» и медное «38». Пустые ячейки с серыми силуэтами остаются без цены. При закрытии меню или переходе на карту подписи исчезают независимо от назначенных в игре клавиш. При наведении на предмет в центре Item Stash цены остальных видимых вещей остаются на экране. Колесо мыши и нажатие на полосу прокрутки скрывают цены. После остановки списка Линза возвращает их к верхнему краю ячеек.
+В стабильной версии 1.59.1 откройте Inventory, Item Stash или контейнер в матче в английском интерфейсе 16:9. При обыске на 16:9 и 16:10 Линза также находит ячейки, когда видна лишь часть меню и таймер выхода закрывает Inventory. Глазик над конвертом письма, свитком рецепта или коробкой косметической схемы означает, что цену можно уточнить. Наведите курсор на ячейку и дождитесь игровой подсказки с названием. Если название однозначно и цена известна, на месте глазика появится сумма. При открытии окна цена появляется после того, как Линза дважды увидит предметы на тех же местах. При обыске цены видны над добычей слева, в том числе в окне с полосой прокрутки, и над вещами персонажа справа. Цена стопки показана цветными числами. Например, 9 серебра и 38 меди отображаются как серебряное «9» и медное «38». Пустые ячейки с серыми силуэтами остаются без цены. При закрытии меню или переходе на карту подписи исчезают независимо от назначенных в игре клавиш. При наведении на предмет в центре Item Stash цены остальных видимых вещей остаются на экране. Колесо мыши и нажатие на полосу прокрутки скрывают цены. После остановки списка Линза возвращает их к верхнему краю ячеек.
 
 Линза учитывает Scarlet Return как один предмет, даже когда в ячейке нет цифры количества. Она добавляет к сумме «При себе» 1 золотую, 16 серебряных и 83 медные монеты.
 
