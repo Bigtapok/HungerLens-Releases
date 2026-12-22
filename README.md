@@ -8,9 +8,9 @@
 
 Examples use the default shortcuts. [How to check and change your shortcuts in Hunger Lens](https://gamelens-five.vercel.app/en/guide/shortcuts/)
 
-HUNGER — первая игра в GameLens. Клиент для Windows называется **Hunger Lens**. На сайте можно попробовать демо перед установкой.
+HUNGER — первая игра в GameLens. Клиент для Windows называется **Hunger Lens**. В [демо без установки](https://gamelens-five.vercel.app/ru/#features) можно сравнить добычу и ставки торговцев, проложить маршрут по Sarlat Farm и проверить таймер эвакуации.
 
-HUNGER is the first game supported by GameLens. The Windows app is called **Hunger Lens**. Try the interactive demo on the website before installing.
+HUNGER is the first game supported by GameLens. The Windows app is called **Hunger Lens**. [Try the demo](https://gamelens-five.vercel.app/en/#features) to compare loot and merchant offers, plan a route on Sarlat Farm and test the extraction timer.
 
 **[Скачать для Windows x64 · Download for Windows x64](https://github.com/Bigtapok/HungerLens-Releases/releases/latest/download/HungerLens-Windows-x64.zip)**  ·  [English](#english)  ·  [Русский](#язык-линзы)
 
@@ -53,7 +53,7 @@ Scarlet Return counts as a single item even when the slot has no quantity label.
 - Open Players on GameLens or add a name or eight-digit ID to https://gamelens-five.vercel.app/ to see total raids, extractions, failures and extraction rate. Stats in My squad opens that player’s page. Only the owner sees characters, local dates and UTC finish times in My account. Times start in 1.56.0.
 - Zoom in to separate nearby markers. A line leads back to the original location. Click the icon to open the corresponding object.
 - Hunger Lens detects 16:10 from the game window. Compass directions, hero detection, skill timers, Team HUD health and armor, and the final exit countdown adjust automatically. The countdown starts at the first announcement. The handoff to the final in-game clock still needs a raid check on 16:10.
-- The first airship announcement starts a 20-minute estimate. If the second exit has not opened, an extra countdown from +08:00 follows. The estimate ends at 28 minutes or when the game clock appears. It clears as soon as Hunger Lens detects success or failure, even before the second airship arrives. If it carries over into another raid, use **Reset extraction timer** in the tray menu. **Skill timers** in Settings controls cooldown estimates.
+- The first extraction balloon announcement starts a 20-minute estimate. If the second exit has not opened, an extra countdown from +08:00 follows. The estimate ends at 28 minutes or when the game clock appears. It clears as soon as Hunger Lens detects success or failure, even before the second airship arrives. If it carries over into another raid, use **Reset extraction timer** in the tray menu. **Skill timers** in Settings controls cooldown estimates.
 
 ### Map, quests and characters
 
@@ -272,7 +272,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 При приближении карты соседние предметы получают отдельные значки. Линия указывает исходное место. Нажмите на значок, чтобы открыть карточку выбранного объекта.
 
-Когда в игре появится английское сообщение об открытии первого дирижабля, справа сверху появится компактный отсчёт «≈20:00». Это ориентир до второго выхода. При переключении в другое окно отсчёт продолжается. Когда справа вверху появляются игровые песочные часы с обратным отсчётом финальных десяти минут, Линза убирает свою оценку и открывает игровые цифры. Если первое объявление было пропущено, финальный таймер игры также блокирует запуск оценки. Если за 20 минут второй выход не открылся, начнётся дополнительный отсчёт от «+08:00». Через 28 минут от первого объявления оценка исчезнет. При распознавании успеха или провала Линза сразу убирает и сбрасывает отсчёт, даже если второй выход ещё не открылся. Открытие хранилища или торговца тоже сбрасывает таймер. Если переход был пропущен, откройте меню значка Линзы в трее и выберите «Сбросить таймер выхода».
+Когда в игре появится английское сообщение об первом шаре эвакуации, справа сверху появится компактный отсчёт «≈20:00». Это ориентир до второго выхода. При переключении в другое окно отсчёт продолжается. Когда справа вверху появляются игровые песочные часы с обратным отсчётом финальных десяти минут, Линза убирает свою оценку и открывает игровые цифры. Если первое объявление было пропущено, финальный таймер игры также блокирует запуск оценки. Если за 20 минут второй выход не открылся, начнётся дополнительный отсчёт от «+08:00». Через 28 минут от первого объявления оценка исчезнет. При распознавании успеха или провала Линза сразу убирает и сбрасывает отсчёт, даже если второй выход ещё не открылся. Открытие хранилища или торговца тоже сбрасывает таймер. Если переход был пропущен, откройте меню значка Линзы в трее и выберите «Сбросить таймер выхода».
 
 Щёлкните по значку с числом на игровой карте. В списке видны названия и координаты объектов. Выберите строку рецепта, чтобы прочитать шанс и ориентир. Кнопка «Поставить флажок» отмечает координаты выбранной строки.
 
