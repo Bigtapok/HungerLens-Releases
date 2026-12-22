@@ -4,6 +4,10 @@
 
 [Справочник игрока](https://gamelens-five.vercel.app/ru/guide/) · [Player guide](https://gamelens-five.vercel.app/en/guide/)
 
+В примерах указаны клавиши по умолчанию. [Как проверить и изменить свои назначения в Линзе](https://gamelens-five.vercel.app/ru/guide/shortcuts/)
+
+Examples use the default shortcuts. [How to check and change your shortcuts in Hunger Lens](https://gamelens-five.vercel.app/en/guide/shortcuts/)
+
 HUNGER — первая игра в GameLens. Клиент для Windows называется **Hunger Lens**. На сайте можно попробовать демо перед установкой.
 
 HUNGER is the first game supported by GameLens. The Windows app is called **Hunger Lens**. Try the interactive demo on the website before installing.
