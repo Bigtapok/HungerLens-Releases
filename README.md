@@ -8,9 +8,9 @@
 
 Examples use the default shortcuts. [How to check and change your shortcuts in Hunger Lens](https://gamelens-five.vercel.app/en/guide/shortcuts/)
 
-HUNGER — первая игра в GameLens. Клиент для Windows называется **Hunger Lens**. В [демо без установки](https://gamelens-five.vercel.app/ru/#features) можно сравнить добычу и ставки торговцев, проложить маршрут по Sarlat Farm и проверить таймер эвакуации.
+HUNGER — первая игра в GameLens. Клиент для Windows называется **Hunger Lens**. В [демо без установки](https://gamelens-five.vercel.app/ru/#features) нажми на знакомый значок в рюкзаке, чтобы узнать название, редкость и цену предмета. Сравни ставки торговцев, проложи маршрут по Sarlat Farm и проверь таймер эвакуации.
 
-HUNGER is the first game supported by GameLens. The Windows app is called **Hunger Lens**. [Try the demo](https://gamelens-five.vercel.app/en/#features) to compare loot and merchant offers, plan a route on Sarlat Farm and test the extraction timer.
+HUNGER is the first game supported by GameLens. The Windows app is called **Hunger Lens**. [Try the demo](https://gamelens-five.vercel.app/en/#features) and select a familiar backpack icon to see the item’s name, rarity and price. Compare merchant offers, plan a route on Sarlat Farm and test the extraction timer.
 
 **[Скачать для Windows x64 · Download for Windows x64](https://github.com/Bigtapok/HungerLens-Releases/releases/latest/download/HungerLens-Windows-x64.zip)**  ·  [English](#english)  ·  [Русский](#язык-линзы)
 
