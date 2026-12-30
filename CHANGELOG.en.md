@@ -1,3 +1,9 @@
+## Stable 1.71.1
+
+- In Settings, select “Sync raids with GameLens” and click Save. Past and new raids from this PC will sync to your account. Older records without cards are uploaded as summaries when available. GameLens sharing settings apply.
+- Updating keeps your previous choice. Open By day → Raids on all PCs to see your history and upload status.
+- If the server rejects a raid card, Lens sends the others and retries that card later.
+
 ## Stable 1.71.0
 
 Older raids and version selection
