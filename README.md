@@ -1,9 +1,9 @@
 # Hunger Lens для Windows
 
-**1.70.2**
+**1.71.0**
 
-Улучшено распознавание квестовых предметов. Полоса может появиться без цены. Наведи курсор и дождись английского названия, чтобы уточнить предмет.
-Improved quest item recognition. A bar may appear without a price. Hover and wait for the English name to identify the item.
+Выберите «По дням» → дату → «Открыть». Старые рейды показывают исход и сохранённый заработок. Прочерк означает, что сумма неизвестна. Для переноса на сайт откройте «Рейды на всех ПК», включите синхронизацию и нажмите «Добавить старые рейды». Сводки используют текущие настройки доступа GameLens.
+Open By day → date → View. Older raids show the outcome and any recorded earnings. A dash means the result is unknown. To transfer summaries to GameLens, open Raids on all PCs, enable sync and select Add older raids. Current sharing settings apply.
 
 При быстрой прокрутке ценники иногда дёргаются. Отметить момент можно через «Баг». / Price labels may jump during fast scrolling. Click Bug to mark the time.
 
@@ -105,11 +105,11 @@ Choose **Share → Publish → Copy code** for a personal category. Anyone with 
 
 ### Rooms, friends and accounts
 
-Update all players to 1.70.2. Open Room → Create room and choose Copy code. Send the code privately to up to two teammates or invite friends directly. Under Join with code, enter a code like K7MP-4XTD-9RWH and select Join. Spaces, hyphens and letter case are optional for short codes. The room closes when the host leaves.
+Update all players to 1.71.0. Open Room → Create room and choose Copy code. Send the code privately to up to two teammates or invite friends directly. Under Join with code, enter a code like K7MP-4XTD-9RWH and select Join. Spaces, hyphens and letter case are optional for short codes. The room closes when the host leaves.
 
 #### Team HUD · test
 
-Update all players to Hunger Lens 1.70.2 and join the same room. Auto color by name is on by default in Room. Your Hunger Lens account name must match your full name in the HUNGER roster. Choose Rename in Account to change it. Hunger Lens picks up your saved name automatically. Guests without a name can choose a color manually. In town, close the map and inventory so the roster is visible. Hunger Lens tracks color changes only in town and keeps your color throughout the raid. After two matching reads, your flag, compass bar and future pings use the detected color. If the color is taken, your flag turns white until it becomes available. Selecting a color manually turns automatic matching off.
+Update all players to Hunger Lens 1.71.0 and join the same room. Auto color by name is on by default in Room. Your Hunger Lens account name must match your full name in the HUNGER roster. Choose Rename in Account to change it. Hunger Lens picks up your saved name automatically. Guests without a name can choose a color manually. In town, open the stash or a shop, wait for prices and close it. Keep the roster visible. Hunger Lens needs three matching readings of the same name and color within 30 seconds. Hunger Lens tracks color changes only in town and keeps your color throughout the raid. After three matching reads, your flag, compass bar and future pings use the detected color. If the color is taken, your flag turns white until it becomes available. Selecting a color manually turns automatic matching off.
 
 Enable Team HUD separately to share vitals. It follows your flag color. A white flag pauses sharing. Cloudflare hosts need the updated client. Custom servers also need the updated relay.
 
@@ -139,7 +139,7 @@ Use **Friends → My ID** to share your public ID. Send a request using a friend
 
 ### Updates and troubleshooting
 
-Use **Update** or **Alt+F11** to select a stable or test build. Review changes offline under **Patch notes**. Click **Bug** in the main window or tray menu to mark an issue, save a ZIP or send a diagnostic report and copy its ID. The last 48 hours of logs can include in-game coordinates. Reports are sent only when you choose to send them.
+Press **Alt+F11** to search all GitHub releases, filter by Stable or Test, save a verified ZIP or confirm installation. Back up your profile before downgrading. **Update** offers the latest builds. Review changes offline under **Patch notes**. Click **Bug** in the main window or tray menu to mark an issue, save a ZIP or send a diagnostic report and copy its ID. The last 48 hours of logs can include in-game coordinates. Reports are sent only when you choose to send them.
 
 Hunger Lens is an independent companion. It uses on-screen images. Item values, map locations and timing are estimates.
 
@@ -293,7 +293,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 Откройте игровую карту, нажмите F6 → «Рецепты» и отметьте нужный свиток. Наведите курсор на значок, чтобы увидеть шанс находки по таблице добычи и ближайший ориентир. На Jacques Bridge свиток Sapper’s Cuirass ищите на поверхности у Gavroche Family Camp.
 
-**[Версия 1.70.2](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.70.2)** показывает снимки объектов карты, цены предметов, квесты, места сбора и добычи, флажки команды и направления на компасе. Линза распознаёт изображение на экране. Карта и цены основаны на [Hunger Atlas](https://hunger.doctor-games.com/).
+**[Версия 1.71.0](https://github.com/Bigtapok/HungerLens-Releases/releases/tag/v1.71.0)** показывает снимки объектов карты, цены предметов, квесты, места сбора и добычи, флажки команды и направления на компасе. Линза распознаёт изображение на экране. Карта и цены основаны на [Hunger Atlas](https://hunger.doctor-games.com/).
 
 В F6 откройте «Вся добыча» → «Двор и поле» → Chicken Coop. На Sarlat Farm теперь 26 возможных мест, на Sombre Forest — 6, на Jacques Bridge — 27. Наведите курсор на материал, чтобы увидеть уровень профессии, выход за сбор и шанс появления одного узла. В карточках двух заданий доступна ссылка «Открыть гайд в браузере».
 
@@ -301,7 +301,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 [История версий и инструкция по обновлению](https://github.com/Bigtapok/HungerLens-Releases/blob/main/CHANGELOG.md)
 
-При первом запуске после обновления Линза один раз покажет изменения между прежней и установленной версиями. «Понятно» закроет окно, а «Все патчноуты» откроет полную историю. Её также можно прочитать без интернета на вкладке «Патчноуты». Нажмите «Обновить» рядом с «Настройками» или используйте Alt+F11. Для установки версии 1.70.2 выберите «Актуальная стабильная» и нажмите «Установить и перезапустить». Тестовые сборки доступны в том же меню. Если клавиша занята другой программой, откройте главное окно Линзы и нажмите Alt+F11 в нём.
+При первом запуске после обновления Линза один раз покажет изменения между прежней и установленной версиями. «Понятно» закроет окно, а «Все патчноуты» откроет полную историю. Её также можно прочитать без интернета на вкладке «Патчноуты». Нажмите Alt+F11, чтобы найти любую опубликованную версию на GitHub. Выберите канал, введите номер и нажмите «Сохранить ZIP» или «Установить и перезапустить». Перед откатом сохраните копию профиля. Кнопка «Обновить» предлагает последние сборки. Если клавиша занята другой программой, откройте главное окно Линзы и нажмите Alt+F11 в нём.
 
 Готовое обновление также устанавливается при полном выходе через меню значка в трее. Настройки сохраняются.
 
@@ -364,11 +364,11 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 На вкладке «Комната» нажмите «Создать комнату» → «Копировать код». Отправьте код лично одному или двум напарникам. Под «Войти по коду» введите код вида K7MP-4XTD-9RWH и нажмите «Войти». Регистр букв и дефисы в коротком коде можно пропустить. Линза владельца должна оставаться запущенной. Владелец получает № 1, гости — № 2 и № 3. Все начинают с белым флажком. Каждый может занять жёлтый, синий или зелёный цвет. Белый освобождает прежний цвет.
 
-Для коротких кодов обновите Линзу до 1.70.2 у всех участников. В открытой комнате Линза продлевает код автоматически. Через 20 минут после последнего продления код истекает. Если сервис кодов недоступен, скопируйте длинный запасной код целиком с сохранением регистра. Прежние приглашения тоже работают.
+Для коротких кодов обновите Линзу до 1.71.0 у всех участников. В открытой комнате Линза продлевает код автоматически. Через 20 минут после последнего продления код истекает. Если сервис кодов недоступен, скопируйте длинный запасной код целиком с сохранением регистра. Прежние приглашения тоже работают.
 
 #### Командный HUD · тест
 
-Обновите Линзу до 1.70.2 у всех участников. Войдите в одну комнату. На вкладке «Комната» автоцвет по нику включён по умолчанию. Ник аккаунта Линзы должен совпадать с ником в списке команды HUNGER. Чтобы сменить его, выберите «Изменить ник» в аккаунте. Линза подхватит новое имя автоматически. Гостям без ника доступен ручной выбор цвета. В городе закройте карту и инвентарь, чтобы был виден список команды. Линза отслеживает смену цвета только в городе. На время рейда цвет сохраняется. После двух совпадений цвет обновится у флажка, полосы на компасе и следующих пингов. Если цвет занят, флажок временно станет белым. Выбор цвета вручную отключает автоматику.
+Обновите Линзу до 1.71.0 у всех участников. Войдите в одну комнату. На вкладке «Комната» автоцвет по нику включён по умолчанию. Ник аккаунта Линзы должен совпадать с ником в списке команды HUNGER. Чтобы сменить его, выберите «Изменить ник» в аккаунте. Линза подхватит новое имя автоматически. Гостям без ника доступен ручной выбор цвета. В городе открой склад или лавку, дождись цен и закрой окно. Оставь список команды видимым. За 30 секунд Линза должна трижды распознать один и тот же ник и цвет. Линза отслеживает смену цвета только в городе. На время рейда цвет сохраняется. После трёх совпадений цвет обновится у флажка, полосы на компасе и следующих пингов. Если цвет занят, флажок временно станет белым. Выбор цвета вручную отключает автоматику.
 
 Для обмена показателями отдельно включите «Командный HUD». Он использует цвет флажка. С белым флажком обмен приостановлен. Для Cloudflare нужен обновлённый клиент у владельца, для своего сервера нужен обновлённый сервер.
 
@@ -392,7 +392,7 @@ Hunger Lens is an independent companion. It uses on-screen images. Item values, 
 
 ## Цены и диагностика
 
-В стабильной версии 1.70.2 откройте Inventory, Item Stash или контейнер в матче в английском интерфейсе. Окно Inventory и обе панели Item Stash поддерживают 16:9 и 16:10. Линза выделяет избранное цветными уголками и пересчитывает цену при изменении количества. При обыске и в этих меню Линза приостанавливает автоматический поиск карты. В Inventory под кошельком видна сумма «При себе». Слово «от» означает, что часть стоимости пока неизвестна. При обыске на 16:9 и 16:10 Линза также находит ячейки, когда видна лишь часть меню и таймер выхода закрывает Inventory. Глазик над конвертом письма, свитком рецепта или коробкой косметической схемы означает, что цену можно уточнить. Наведите курсор на ячейку и дождитесь игровой подсказки с названием. Если название однозначно и цена известна, на месте глазика появится сумма. При открытии окна цена появляется после того, как Линза дважды увидит предметы на тех же местах. При обыске цены видны над добычей слева, в том числе в окне с полосой прокрутки, и над вещами персонажа справа. Цена стопки показана цветными числами. Например, 9 серебра и 38 меди отображаются как серебряное «9» и медное «38». Пустые ячейки с серыми силуэтами остаются без цены. При закрытии меню или переходе на карту подписи исчезают независимо от назначенных в игре клавиш. При наведении на предмет в центре Item Stash цены остальных видимых вещей остаются на экране. При обыске, на складе и в лавке прокрутите список колесом или потяните ползунок. Цены, уголки избранного и квестовые метки следуют за предметами. При сбое захвата Линза повторяет попытку прямо во время прокрутки. При повторных задержках в лавке или на складе Линза проверяет другой способ захвата и ненадолго оставляет его, если он быстрее. Если Линза теряет предмет из виду, его подпись вернётся после распознавания. При резком переходе дайте новым строкам загрузиться.
+В стабильной версии 1.71.0 откройте Inventory, Item Stash или контейнер в матче в английском интерфейсе. Окно Inventory и обе панели Item Stash поддерживают 16:9 и 16:10. Линза выделяет избранное цветными уголками и пересчитывает цену при изменении количества. При обыске и в этих меню Линза приостанавливает автоматический поиск карты. В Inventory под кошельком видна сумма «При себе». Слово «от» означает, что часть стоимости пока неизвестна. При обыске на 16:9 и 16:10 Линза также находит ячейки, когда видна лишь часть меню и таймер выхода закрывает Inventory. Глазик над конвертом письма, свитком рецепта или коробкой косметической схемы означает, что цену можно уточнить. Наведите курсор на ячейку и дождитесь игровой подсказки с названием. Если название однозначно и цена известна, на месте глазика появится сумма. При открытии окна цена появляется после того, как Линза дважды увидит предметы на тех же местах. При обыске цены видны над добычей слева, в том числе в окне с полосой прокрутки, и над вещами персонажа справа. Цена стопки показана цветными числами. Например, 9 серебра и 38 меди отображаются как серебряное «9» и медное «38». Пустые ячейки с серыми силуэтами остаются без цены. При закрытии меню или переходе на карту подписи исчезают независимо от назначенных в игре клавиш. При наведении на предмет в центре Item Stash цены остальных видимых вещей остаются на экране. При обыске, на складе и в лавке прокрутите список колесом или потяните ползунок. Цены, уголки избранного и квестовые метки следуют за предметами. При сбое захвата Линза повторяет попытку прямо во время прокрутки. При повторных задержках в лавке или на складе Линза проверяет другой способ захвата и ненадолго оставляет его, если он быстрее. Если Линза теряет предмет из виду, его подпись вернётся после распознавания. При резком переходе дайте новым строкам загрузиться.
 
 Линза учитывает Scarlet Return как один предмет, даже когда в ячейке нет цифры количества. Она добавляет к сумме «При себе» 1 золотую, 16 серебряных и 83 медные монеты.
 
