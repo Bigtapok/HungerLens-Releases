@@ -1,3 +1,9 @@
+## Stable 1.72.0
+
+- Open Raid history in your GameLens account to see your best raid, total losses, average entry gear value and net per hour. Filters apply to all metrics.
+- Compare maps and characters, choose a friend or enter a player ID. Comparisons load all available pages and respect each player's sharing settings.
+- Fixed the sync queue. If the server rejects one character’s result, Lens can still upload eligible raids from other characters.
+
 ## Stable 1.71.2
 
 - Fixed weapons being counted in both the backpack and weapon row after scrolling. Each occupied weapon slot counts once. Two identical weapons in separate slots count separately.
