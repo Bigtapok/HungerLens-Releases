@@ -1,3 +1,9 @@
+## Stable 1.71.2
+
+- Fixed weapons being counted in both the backpack and weapon row after scrolling. Each occupied weapon slot counts once. Two identical weapons in separate slots count separately.
+- Older raid cards exclude weapons assigned to invalid backpack slots from the estimate. Recorded prices are preserved. If the slot cannot be recovered, the result stays approximate.
+- A “?” on a single item means it was seen earlier and needs verification. Open Inventory after extraction before unloading to verify the result.
+
 ## Stable 1.71.1
 
 - In Settings, select “Sync raids with GameLens” and click Save. Past and new raids from this PC will sync to your account. Older records without cards are uploaded as summaries when available. GameLens sharing settings apply.
