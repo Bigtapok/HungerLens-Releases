@@ -1,3 +1,9 @@
+## Stable 1.73.0
+
+- Open Item Stash → General Storage and scroll the left pane with short pauses. The counter shows how many occupied slots Lens has recognized.
+- Hover over an item or use the price hotkey to see In stash for this character on this PC. ≥ means at least. Scan again after sorting or moving items.
+- Links in Lens now open lensfor.games.
+
 ## Stable 1.72.0
 
 - Open Raid history in your GameLens account to see your best raid, total losses, average entry gear value and net per hour. Filters apply to all metrics.
