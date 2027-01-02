@@ -1,3 +1,9 @@
+## Stable 1.73.1
+
+- Stash scanning includes temporary slots for trader rewards even when occupancy exceeds the regular limit.
+- Items with the eye icon and non-stackable keys count as skipped slots and no longer block completion. Hover over any other item marked “?” until its name appears.
+- Lens checks the details on similar bottles and retries incomplete capacity readings.
+
 ## Stable 1.73.0
 
 - Open Item Stash → General Storage and scroll the left pane with short pauses. The counter shows how many occupied slots Lens has recognized.
