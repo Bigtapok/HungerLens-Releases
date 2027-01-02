@@ -1,3 +1,9 @@
+## Stable 1.74.0
+
+- Open Item Stash → Weapon Storage. Lens automatically counts weapons on the left. Scroll longer lists with pauses. Hover over “?” to confirm a name.
+- In a raid, In stash shows the number of copies of that weapon. Loaded rounds and weapons you carry are excluded.
+- Weapon Storage and General Storage have separate progress and scan times for each character.
+
 ## Stable 1.73.1
 
 - Stash scanning includes temporary slots for trader rewards even when occupancy exceeds the regular limit.
